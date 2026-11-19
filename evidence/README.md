@@ -7,5 +7,8 @@ Chụp 19/11/2026 từ CoreIOT, thiết bị giả `tools/sim_device.py --demo` 
 | `T11_T12_dashboard_pump_on_soil_rising.jpg` | T11, T12 | Dashboard: biểu đồ 4 key, công tắc Pump bật, thẻ giá trị; đường đất tăng từ 20 lên khoảng 65 trong lúc bơm bật |
 | `T12_T13_rulechain_v2_diagram.jpg` | T12, T13 | `Garden Rule Chain v2`: soil<30 → setPump true, soil>60 → setPump false, temp>33 → setFan true, temp<31 → setFan false, temp>35 → create alarm, nhánh RPC từ dashboard |
 | `T13_alarm_high_temperature_critical.jpg` | T13 | Alarm "High Temperature", mức Critical, của `GARDEN_NODE1` |
+| `T12_rpc_log_manual_mode.txt` | T12 | Log thiết bị giả `--demo --manual` với `Garden Rule Chain v3` (20/11/2026): đúng 4 lệnh `setPump True`, `setPump False`, `setFan True`, `setFan False`, mỗi lệnh một lần khi trạng thái cần đổi. Thiết bị giả ở chế độ manual nên không tự đổi bơm/quạt: lệnh đến từ RuleChain |
+
+Lưu ý bằng chứng: sơ đồ trên là v2; v3 cùng sơ đồ, chỉ thêm điều kiện lọc theo trạng thái `pump`/`fan` hiện tại. Ảnh `T11_T12_dashboard_pump_on_soil_rising.jpg` chụp khi thiết bị giả ở chế độ `auto` (tự bật bơm khi đất < 30), nên một mình ảnh đó không phân biệt được RuleChain với logic của thiết bị giả. Log `T12_rpc_log_manual_mode.txt` mới là bằng chứng RuleChain gửi lệnh. Ảnh Alarm (T13) sinh ở phía CoreIOT nên không bị ảnh hưởng.
 
 Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay ảnh.

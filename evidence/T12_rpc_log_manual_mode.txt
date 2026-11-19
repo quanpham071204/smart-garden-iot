@@ -1,0 +1,54 @@
+# T12: log thiet bi gia --demo --manual, profile garden, Garden Rule Chain v3 (20/11/2026)
+# Thiet bi gia o che do manual: no KHONG tu doi bom/quan; moi dong 'RPC:' den tu RuleChain (CoreIOT).
+# Moi lenh chi gui 1 lan khi trang thai can doi (khong lap moi 5 giay).
+# Dong 'RPC:' = lenh nhan duoc; 'Sent:' = telemetry gui len (rut gon).
+
+Sent: {'temperature': 29.2, 'humidity': 64.2, 'soil': 20.0, 'light': 62.8, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Connected to CoreIOT
+RPC: setPump True
+Sent: {'temperature': 29.5, 'humidity': 63.5, 'soil': 24.9, 'light': 62.2, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.5, 'humidity': 63.1, 'soil': 27.4, 'light': 60.4, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.0, 'humidity': 63.7, 'soil': 32.1, 'light': 62.9, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.2, 'humidity': 64.1, 'soil': 37.8, 'light': 60.0, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.0, 'humidity': 64.2, 'soil': 41.4, 'light': 62.4, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.3, 'humidity': 63.7, 'soil': 45.9, 'light': 61.9, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.3, 'humidity': 64.3, 'soil': 48.8, 'light': 62.9, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.1, 'humidity': 64.5, 'soil': 53.7, 'light': 60.3, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.2, 'humidity': 63.8, 'soil': 56.8, 'light': 57.7, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.0, 'humidity': 64.7, 'soil': 60.0, 'light': 57.2, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.6, 'humidity': 64.7, 'soil': 65.6, 'light': 56.7, 'pump': True, 'fan': False, 'fw_version': '1.0.0'}
+RPC: setPump False
+Sent: {'temperature': 28.8, 'humidity': 63.7, 'soil': 67.1, 'light': 59.1, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.6, 'humidity': 64.4, 'soil': 66.9, 'light': 61.2, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.0, 'humidity': 64.8, 'soil': 68.4, 'light': 61.3, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.1, 'humidity': 65.1, 'soil': 70.0, 'light': 63.6, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.3, 'humidity': 64.1, 'soil': 71.1, 'light': 62.5, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.6, 'humidity': 64.0, 'soil': 72.9, 'light': 61.1, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.4, 'humidity': 64.6, 'soil': 71.3, 'light': 60.2, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.5, 'humidity': 63.8, 'soil': 70.7, 'light': 58.8, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.9, 'humidity': 63.6, 'soil': 71.5, 'light': 59.0, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.6, 'humidity': 63.5, 'soil': 70.8, 'light': 56.1, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.9, 'humidity': 63.4, 'soil': 72.2, 'light': 53.9, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 29.5, 'humidity': 64.2, 'soil': 74.1, 'light': 52.7, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 64.5, 'soil': 73.9, 'light': 55.5, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+RPC: setFan True
+Sent: {'temperature': 37.0, 'humidity': 65.4, 'soil': 75.6, 'light': 58.0, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.1, 'soil': 76.2, 'light': 55.7, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.4, 'soil': 77.8, 'light': 53.6, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.6, 'soil': 79.0, 'light': 51.3, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 67.0, 'soil': 77.0, 'light': 52.5, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.1, 'soil': 77.3, 'light': 51.1, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.7, 'soil': 78.8, 'light': 54.0, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.3, 'soil': 79.5, 'light': 56.9, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 37.0, 'humidity': 66.0, 'soil': 78.7, 'light': 59.1, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.0, 'humidity': 65.9, 'soil': 78.6, 'light': 60.4, 'pump': False, 'fan': True, 'fw_version': '1.0.0'}
+RPC: setFan False
+Sent: {'temperature': 27.7, 'humidity': 65.7, 'soil': 77.2, 'light': 59.2, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 27.7, 'humidity': 65.3, 'soil': 76.8, 'light': 58.7, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.0, 'humidity': 64.5, 'soil': 77.8, 'light': 58.5, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.2, 'humidity': 64.0, 'soil': 78.4, 'light': 57.5, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.6, 'humidity': 63.0, 'soil': 80.1, 'light': 57.7, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.2, 'humidity': 63.8, 'soil': 79.4, 'light': 58.2, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.2, 'humidity': 63.8, 'soil': 77.9, 'light': 56.3, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.2, 'humidity': 63.7, 'soil': 77.2, 'light': 58.1, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
+Sent: {'temperature': 28.2, 'humidity': 63.6, 'soil': 75.6, 'light': 60.0, 'pump': False, 'fan': False, 'fw_version': '1.0.0'}
