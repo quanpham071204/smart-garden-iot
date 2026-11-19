@@ -24,7 +24,10 @@ FW_VERSION = "1.0.0"
 DEMO = "--demo" in sys.argv   # scripted dry-soil / high-temperature events (see step_sensors)
 demo_tick = 0
 
-state = {"pump": False, "fan": False, "mode": "auto"}
+MANUAL = "--manual" in sys.argv   # start in manual mode: the sim never switches outputs by itself,
+                                   # so any pump/fan change in the log came from RPC (RuleChain/dashboard)
+
+state = {"pump": False, "fan": False, "mode": "manual" if MANUAL else "auto"}
 sensors = {"temperature": 29.0, "humidity": 65.0, "soil": 50.0, "light": 60.0}
 
 

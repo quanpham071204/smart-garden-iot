@@ -129,8 +129,11 @@ def on_message(client, userdata, msg):
         req = json.loads(msg.payload)
         name = req["device"]
         data = req["data"]
-    except (ValueError, KeyError):
+    except (ValueError, KeyError, TypeError):
         print("Bad RPC payload:", msg.payload)
+        return
+    if not isinstance(data, dict):
+        print("Bad RPC payload (data is not an object):", msg.payload)
         return
     result = apply_command(name, data.get("method", ""), data.get("params"))
     reply = {"device": name, "id": data.get("id"),
@@ -189,13 +192,14 @@ async function cmd(d,m,p){await fetch('/api/cmd',{method:'POST',headers:{'Conten
 async function load(){
  const s=await (await fetch('/api/state')).json();
  let h='<tr><th>Device</th><th>Temp</th><th>Humi</th><th>Soil</th><th>Light</th><th>Pump</th><th>Fan</th><th>Mode</th><th>Anomaly</th><th>Control</th></tr>';
- for(const [n,d] of Object.entries(s)){const v=d.values,o=d.outputs;
-  h+=`<tr><td>${n}</td><td>${v.temperature??'-'}</td><td>${v.humidity??'-'}</td><td>${v.soil??'-'}</td><td>${v.light??'-'}</td>
-  <td>${o.pump?'ON':'OFF'}</td><td>${o.fan?'ON':'OFF'}</td><td>${o.mode}</td>
+ const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const [n,d] of Object.entries(s)){const v=d.values,o=d.outputs;const e=esc(n);
+  h+=`<tr><td>${e}</td><td>${esc(v.temperature??'-')}</td><td>${esc(v.humidity??'-')}</td><td>${esc(v.soil??'-')}</td><td>${esc(v.light??'-')}</td>
+  <td>${o.pump?'ON':'OFF'}</td><td>${o.fan?'ON':'OFF'}</td><td>${esc(o.mode)}</td>
   <td class="${d.anomaly?'bad':''}">${d.anomaly?'YES':'no'}</td><td>
-  <button onclick="cmd('${n}','setPump',true)">Pump on</button><button onclick="cmd('${n}','setPump',false)">Pump off</button>
-  <button onclick="cmd('${n}','setFan',true)">Fan on</button><button onclick="cmd('${n}','setFan',false)">Fan off</button>
-  <button onclick="cmd('${n}','setMode','auto')">Auto</button></td></tr>`;}
+  <button data-d="${e}" onclick="cmd(this.dataset.d,'setPump',true)">Pump on</button><button data-d="${e}" onclick="cmd(this.dataset.d,'setPump',false)">Pump off</button>
+  <button data-d="${e}" onclick="cmd(this.dataset.d,'setFan',true)">Fan on</button><button data-d="${e}" onclick="cmd(this.dataset.d,'setFan',false)">Fan off</button>
+  <button data-d="${e}" onclick="cmd(this.dataset.d,'setMode','auto')">Auto</button></td></tr>`;}
  document.getElementById('t').innerHTML=h;}
 load();setInterval(load,2000);
 </script></body></html>"""

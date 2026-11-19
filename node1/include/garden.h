@@ -14,6 +14,7 @@ struct GardenState
     volatile bool pump;
     volatile bool fan;
     volatile bool autoMode; // true = auto, false = manual
+    volatile bool sensorsReady; // set after the first soil/light reading; control waits for it
     // last ESP-NOW packet from node2
     volatile bool node2Valid;
     volatile uint8_t node2Id;
@@ -23,6 +24,8 @@ struct GardenState
 };
 
 extern GardenState garden;
+// Protects the multi-field ESP-NOW packet copy (writer: WiFi task, readers: JSON/LCD)
+extern portMUX_TYPE garden_mux;
 
 // Tasks
 void sensors_task(void *pvParameters);

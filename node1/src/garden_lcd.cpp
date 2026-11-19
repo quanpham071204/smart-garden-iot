@@ -22,10 +22,25 @@ void lcd_task(void *pvParameters)
     char l1[40], l2[40];
     while (1)
     {
+        // Page 2 (node2 data from ESP-NOW) only exists once a packet has arrived
+        bool hasNode2 = garden.node2Valid;
+        if (page > (hasNode2 ? 2 : 1))
+            page = 0;
         if (page == 0)
         {
             snprintf(l1, sizeof(l1), "Temp: %.1f C", glob_temperature);
             snprintf(l2, sizeof(l2), "Humi: %.1f %%", glob_humidity);
+        }
+        else if (page == 2)
+        {
+            portENTER_CRITICAL(&garden_mux);
+            uint8_t id = garden.node2Id;
+            uint8_t kind = garden.node2Kind;
+            uint16_t value = garden.node2Value;
+            uint32_t counter = garden.node2Counter;
+            portEXIT_CRITICAL(&garden_mux);
+            snprintf(l1, sizeof(l1), "N%u %s:%u", id, kind == 1 ? "Mot" : "Lt", value);
+            snprintf(l2, sizeof(l2), "pkt #%lu", (unsigned long)counter);
         }
         else
         {
@@ -35,7 +50,7 @@ void lcd_task(void *pvParameters)
         }
         print_line(0, l1);
         print_line(1, l2);
-        page ^= 1;
+        page = (page + 1) % (hasNode2 ? 3 : 2);
         vTaskDelay(pdMS_TO_TICKS(LCD_PAGE_PERIOD_MS));
     }
 }

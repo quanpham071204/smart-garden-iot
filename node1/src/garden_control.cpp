@@ -6,7 +6,7 @@ void control_task(void *pvParameters)
 {
     while (1)
     {
-        if (garden.autoMode)
+        if (garden.autoMode && garden.sensorsReady)
         {
             float soil = garden.soil;
             float temp = glob_temperature;

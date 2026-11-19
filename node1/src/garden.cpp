@@ -3,6 +3,29 @@
 #include <ArduinoJson.h>
 
 GardenState garden = {};
+portMUX_TYPE garden_mux = portMUX_INITIALIZER_UNLOCKED;
+
+// Consistent copy of the last ESP-NOW packet (all fields from the same packet)
+struct Node2Snap
+{
+    bool valid;
+    uint8_t id, kind;
+    uint16_t value;
+    uint32_t counter;
+};
+
+static Node2Snap node2_snapshot()
+{
+    Node2Snap s;
+    portENTER_CRITICAL(&garden_mux);
+    s.valid = garden.node2Valid;
+    s.id = garden.node2Id;
+    s.kind = garden.node2Kind;
+    s.value = garden.node2Value;
+    s.counter = garden.node2Counter;
+    portEXIT_CRITICAL(&garden_mux);
+    return s;
+}
 
 static void write_relay(uint8_t pin, bool on)
 {
@@ -40,21 +63,25 @@ void garden_set_mode(bool autoMode)
 String garden_telemetry_json()
 {
     StaticJsonDocument<384> doc;
-    doc["temperature"] = glob_temperature;
-    doc["humidity"] = glob_humidity;
+    // A failed DHT read leaves -1: omit the key so RuleChain does not act on a bogus value
+    if (glob_temperature >= 0)
+        doc["temperature"] = glob_temperature;
+    if (glob_humidity >= 0)
+        doc["humidity"] = glob_humidity;
     doc["soil"] = garden.soil;
     doc["light"] = garden.light;
     doc["pump"] = (bool)garden.pump;
     doc["fan"] = (bool)garden.fan;
     doc["fw_version"] = FW_VERSION;
-    if (garden.node2Valid)
+    Node2Snap n2 = node2_snapshot();
+    if (n2.valid)
     {
-        doc["node2_id"] = garden.node2Id;
-        if (garden.node2Kind == 1)
-            doc["node2_motion"] = garden.node2Value;
+        doc["node2_id"] = n2.id;
+        if (n2.kind == 1)
+            doc["node2_motion"] = n2.value;
         else
-            doc["node2_light"] = garden.node2Value;
-        doc["node2_counter"] = garden.node2Counter;
+            doc["node2_light"] = n2.value;
+        doc["node2_counter"] = n2.counter;
     }
     String out;
     serializeJson(doc, out);
@@ -74,13 +101,14 @@ String garden_state_json()
     doc["mode"] = garden.autoMode ? "auto" : "manual";
     doc["fw_version"] = FW_VERSION;
     doc["channel"] = WiFi.channel();
-    doc["node2_valid"] = (bool)garden.node2Valid;
-    if (garden.node2Valid)
+    Node2Snap n2 = node2_snapshot();
+    doc["node2_valid"] = n2.valid;
+    if (n2.valid)
     {
-        doc["node2_id"] = garden.node2Id;
-        doc["node2_kind"] = garden.node2Kind == 1 ? "motion" : "light";
-        doc["node2_value"] = garden.node2Value;
-        doc["node2_counter"] = garden.node2Counter;
+        doc["node2_id"] = n2.id;
+        doc["node2_kind"] = n2.kind == 1 ? "motion" : "light";
+        doc["node2_value"] = n2.value;
+        doc["node2_counter"] = n2.counter;
     }
     String out;
     serializeJson(doc, out);

@@ -32,6 +32,7 @@ void sensors_task(void *pvParameters)
         // Soil: dry raw -> 0 %, wet raw -> 100 %
         garden.soil = map_percent(soilRaw, SOIL_RAW_DRY, SOIL_RAW_WET);
         garden.light = map_percent(lightRaw, LIGHT_RAW_DARK, LIGHT_RAW_BRIGHT);
+        garden.sensorsReady = true;  // control_task must not act on the initial soil = 0
         vTaskDelay(pdMS_TO_TICKS(SENSOR_PERIOD_MS));
     }
 }

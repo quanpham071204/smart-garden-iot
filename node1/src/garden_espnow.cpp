@@ -10,11 +10,13 @@ static void on_recv(const esp_now_recv_info_t *info, const uint8_t *data, int le
         return;
     espnow_msg_t msg;
     memcpy(&msg, data, sizeof(msg));
+    portENTER_CRITICAL(&garden_mux);
     garden.node2Id = msg.id;
     garden.node2Kind = msg.kind;
     garden.node2Value = msg.value;
     garden.node2Counter = msg.counter;
     garden.node2Valid = true;
+    portEXIT_CRITICAL(&garden_mux);
 }
 
 void espnow_task(void *pvParameters)
