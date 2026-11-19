@@ -46,8 +46,9 @@ void handleWebSocketMessage(String message)
 
         Serial.println("📥 Nhận cấu hình từ WebSocket:");
         Serial.println("SSID: " + WIFI_SSID);
-        Serial.println("PASS: " + WIFI_PASS);
-        Serial.println("TOKEN: " + CORE_IOT_TOKEN);
+        // Do not echo secrets to Serial (logs get pasted into reports): print only the length
+        Serial.println("PASS: (" + String(WIFI_PASS.length()) + " chars)");
+        Serial.println("TOKEN: (" + String(CORE_IOT_TOKEN.length()) + " chars)");
         Serial.println("SERVER: " + CORE_IOT_SERVER);
         Serial.println("PORT: " + CORE_IOT_PORT);
 

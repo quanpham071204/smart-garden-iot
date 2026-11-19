@@ -53,7 +53,7 @@ void Delete_info_File()
 void Save_info_File(String wifi_ssid, String wifi_pass, String CORE_IOT_TOKEN, String CORE_IOT_SERVER, String CORE_IOT_PORT)
 {
   Serial.println(wifi_ssid);
-  Serial.println(wifi_pass);
+  Serial.println("WiFi password: (" + String(wifi_pass.length()) + " chars)");
 
   DynamicJsonDocument doc(4096);
   doc["WIFI_SSID"] = wifi_ssid;

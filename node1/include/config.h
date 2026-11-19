@@ -53,4 +53,12 @@
 #include "secrets.example.h"
 #endif
 
+// Optional OTA login for /update: set both in secrets.h; leaving the password empty keeps /update open
+#ifndef SECRET_OTA_USER
+#define SECRET_OTA_USER "admin"
+#endif
+#ifndef SECRET_OTA_PASS
+#define SECRET_OTA_PASS ""
+#endif
+
 #endif

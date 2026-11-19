@@ -81,6 +81,8 @@ python gateway.py --simulate            # 2 thiết bị giả; mở http://loca
 python gateway.py                       # nhận dữ liệu thật qua POST /ingest {"device":..,"data":{..}}
 ```
 
+Giao diện và `/api/cmd` không có đăng nhập nên gateway mặc định chỉ nghe `127.0.0.1`; chỉ dùng `--host 0.0.0.0` (hoặc `WEB_HOST`) khi thiết bị khác trong LAN tin cậy cần POST vào `/ingest`. Trang OTA `/update` trên board có thể đặt đăng nhập bằng `SECRET_OTA_USER`/`SECRET_OTA_PASS` trong `secrets.h` (mật khẩu rỗng = không đăng nhập).
+
 Không có `GATEWAY_TOKEN` thì gateway chạy cục bộ, không nối CoreIOT. Gateway gửi `v1/gateway/connect`, `v1/gateway/telemetry` (kèm `anomaly` 0/1), nhận `v1/gateway/rpc` và trả lời. Bất thường (z-score cửa sổ 30 mẫu, ngưỡng 3) trên `temperature`, `soil` ghi vào `gateway/logs/events.csv` cùng các lệnh điều khiển.
 
 ## Thiết bị giả (dựng dashboard trước khi có board)

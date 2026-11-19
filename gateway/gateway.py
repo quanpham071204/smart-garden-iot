@@ -239,12 +239,15 @@ def main():
     ap.add_argument("--simulate", action="store_true", help="generate fake data for 2 devices")
     ap.add_argument("--period", type=float, default=2.0, help="simulation period in seconds")
     ap.add_argument("--port", type=int, default=int(os.environ.get("WEB_PORT", "5000")))
+    # The UI and /api/cmd have no login, so listen on this PC only unless told otherwise.
+    # Use --host 0.0.0.0 only when other devices on a trusted LAN must POST to /ingest.
+    ap.add_argument("--host", default=os.environ.get("WEB_HOST", "127.0.0.1"))
     args = ap.parse_args()
 
     start_mqtt()
     if args.simulate:
         threading.Thread(target=simulate_loop, args=(args.period,), daemon=True).start()
-    app.run(host="0.0.0.0", port=args.port, threaded=True)
+    app.run(host=args.host, port=args.port, threaded=True)
 
 
 if __name__ == "__main__":

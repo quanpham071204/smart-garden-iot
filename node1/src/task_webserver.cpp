@@ -79,6 +79,9 @@ void connnectWSV()
     server.on("/styles.css", HTTP_GET, [](AsyncWebServerRequest *request)
               { request->send(LittleFS, "/styles.css", "text/css"); });
     server.begin();
+    // /update (OTA) asks for a login when SECRET_OTA_PASS is set in secrets.h; empty = open (lab demo)
+    if (strlen(SECRET_OTA_PASS) > 0)
+        ElegantOTA.setAuth(SECRET_OTA_USER, SECRET_OTA_PASS);
     ElegantOTA.begin(&server);
     webserver_isrunning = true;
 }
