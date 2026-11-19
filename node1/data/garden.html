@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Garden</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background: #f1f6f1; color: #223; }
+  header { background: #2e7d32; color: #fff; padding: 12px 16px; }
+  main { max-width: 640px; margin: 0 auto; padding: 12px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card { background: #fff; border-radius: 8px; padding: 12px; box-shadow: 0 1px 3px #0002; }
+  .card b { display: block; font-size: 1.6em; }
+  button { padding: 10px 14px; margin: 4px 4px 0 0; border: 0; border-radius: 6px;
+           background: #2e7d32; color: #fff; font-size: 1em; }
+  button.off { background: #777; }
+  a { color: #1565c0; margin-right: 12px; }
+  small { color: #555; }
+</style>
+</head>
+<body>
+<header><h2 style="margin:0">Smart Garden</h2><small id="fw" style="color:#cfe"></small></header>
+<main>
+  <div class="grid">
+    <div class="card">Nhiệt độ<b id="temperature">--</b></div>
+    <div class="card">Độ ẩm KK<b id="humidity">--</b></div>
+    <div class="card">Độ ẩm đất<b id="soil">--</b></div>
+    <div class="card">Ánh sáng<b id="light">--</b></div>
+  </div>
+  <div class="card" style="margin-top:10px">
+    <div>Chế độ: <b id="mode" style="display:inline">--</b></div>
+    <button onclick="cmd('mode=auto')">Auto</button>
+    <button onclick="cmd('mode=manual')">Manual</button>
+    <hr>
+    <div>Bơm: <b id="pump" style="display:inline">--</b></div>
+    <button onclick="cmd('pump=1')">Bật bơm</button>
+    <button class="off" onclick="cmd('pump=0')">Tắt bơm</button>
+    <div style="margin-top:8px">Quạt: <b id="fan" style="display:inline">--</b></div>
+    <button onclick="cmd('fan=1')">Bật quạt</button>
+    <button class="off" onclick="cmd('fan=0')">Tắt quạt</button>
+    <p><small>Bấm bật/tắt bơm hoặc quạt sẽ chuyển sang chế độ manual.</small></p>
+  </div>
+  <div class="card" style="margin-top:10px" id="n2">Node2: chưa có dữ liệu</div>
+  <p><a href="/update">OTA (/update)</a><a href="/settings">Cài đặt WiFi/CoreIOT</a></p>
+</main>
+<script>
+function show(s) {
+  const f = (id, v) => { document.getElementById(id).textContent = v; };
+  f('temperature', s.temperature.toFixed(1) + ' °C');
+  f('humidity', s.humidity.toFixed(1) + ' %');
+  f('soil', s.soil.toFixed(0) + ' %');
+  f('light', s.light.toFixed(0) + ' %');
+  f('mode', s.mode);
+  f('pump', s.pump ? 'ON' : 'OFF');
+  f('fan', s.fan ? 'ON' : 'OFF');
+  f('fw', 'FW ' + s.fw_version + ' | kênh WiFi ' + s.channel);
+  if (s.node2_valid)
+    f('n2', 'Node2 #' + s.node2_id + ' ' + s.node2_kind + ' = ' + s.node2_value + ' (gói ' + s.node2_counter + ')');
+}
+async function refresh() {
+  try { show(await (await fetch('/api/state')).json()); } catch (e) {}
+}
+async function cmd(body) {
+  try {
+    const r = await fetch('/api/cmd', { method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body });
+    show(await r.json());
+  } catch (e) {}
+}
+refresh();
+setInterval(refresh, 2000);
+</script>
+</body>
+</html>

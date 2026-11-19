@@ -1,0 +1,466 @@
+diff --git a/.gitignore b/.gitignore
+index 89cc49c..38c0a02 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -3,3 +3,4 @@
+ .vscode/c_cpp_properties.json
+ .vscode/launch.json
+ .vscode/ipch
++include/secrets.h
+diff --git a/platformio.ini b/platformio.ini
+index 838ab8c..00b475c 100644
+--- a/platformio.ini
++++ b/platformio.ini
+@@ -26,11 +26,14 @@ build_flags =
+ lib_deps = 
+     # The exact version
+     #robtillaart/DHT20 @ 0.3.1
+-    tanakamasayuki/TensorFlowLite_ESP32@1.0.0
+     adafruit/Adafruit NeoPixel@^1.15.1
+     DHT20
+     LCD
+     PubSubClient
+     https://github.com/me-no-dev/ESPAsyncWebServer.git
+ 
++build_src_filter =
++    +<*>
++    -<tinyml.cpp>
++
+ lib_compat_mode = strict
+\ No newline at end of file
+diff --git a/src/coreiot.cpp b/src/coreiot.cpp
+index fcc8e30..b4a612c 100644
+--- a/src/coreiot.cpp
++++ b/src/coreiot.cpp
+@@ -1,130 +1,170 @@
+ #include "coreiot.h"
++#include "garden.h"
+ 
+-// ----------- CONFIGURE THESE! -----------
+-const char* coreIOT_Server = "<REDACTED-teacher-ip>";  
+-const char* coreIOT_Token = "<REDACTED-teacher-token>";   // Device Access Token
+-const int   mqttPort = 1883;
+-// ----------------------------------------
+-
+-WiFiClient espClient;
+-PubSubClient client(espClient);
+-
+-
+-void reconnect() {
+-  // Loop until we're reconnected
+-  while (!client.connected()) {
+-    Serial.print("Attempting MQTT connection...");
+-    // Attempt to connect (username=token, password=empty)
+-    //if (client.connect("ESP32Client", coreIOT_Token, NULL)) {
+-    String clientId = "ESP32Client-";
+-    clientId += String(random(0xffff), HEX);
+-
+-    if (client.connect(clientId.c_str())) {
+-        
+-      Serial.println("connected to CoreIOT Server!");
+-      client.subscribe("v1/devices/me/rpc/request/+");
+-      Serial.println("Subscribed to v1/devices/me/rpc/request/+");
+-
+-    } else {
+-      Serial.print("failed, rc=");
+-      Serial.print(client.state());
+-      Serial.println(" try again in 5 seconds");
+-      delay(5000);
+-    }
+-  }
+-}
+-
++// CoreIOT / ThingsBoard MQTT client (PubSubClient). Server, port and token
++// come from global.cpp (saved config or secrets.h defaults): nothing is hard-coded here.
+ 
+-void callback(char* topic, byte* payload, unsigned int length) {
+-  Serial.print("Message arrived [");
+-  Serial.print(topic);
+-  Serial.println("] ");
++static WiFiClient espClient;
++static PubSubClient client(espClient);
+ 
+-  // Allocate a temporary buffer for the message
+-  char message[length + 1];
+-  memcpy(message, payload, length);
+-  message[length] = '\0';
+-  Serial.print("Payload: ");
+-  Serial.println(message);
++static const char *TOPIC_TELEMETRY = "v1/devices/me/telemetry";
++static const char *TOPIC_ATTRIBUTES = "v1/devices/me/attributes";
++static const char *TOPIC_RPC_REQ = "v1/devices/me/rpc/request/+";
++static const char *TOPIC_RPC_RESP = "v1/devices/me/rpc/response/";
+ 
+-  // Parse JSON
+-  StaticJsonDocument<256> doc;
+-  DeserializationError error = deserializeJson(doc, message);
++static volatile bool attributesDirty = true;
+ 
+-  if (error) {
+-    Serial.print("deserializeJson() failed: ");
+-    Serial.println(error.c_str());
+-    return;
+-  }
+-
+-  const char* method = doc["method"];
+-  if (strcmp(method, "setStateLED") == 0) {
+-    // Check params type (could be boolean, int, or string according to your RPC)
+-    // Example: {"method": "setValueLED", "params": "ON"}
+-    const char* params = doc["params"];
+-
+-    if (strcmp(params, "ON") == 0) {
+-      Serial.println("Device turned ON.");
+-      //TODO
++// Thread-safe request: the MQTT task publishes on its next loop
++void coreiot_publish_attributes()
++{
++    attributesDirty = true;
++}
+ 
+-    } else {   
+-      Serial.println("Device turned OFF.");
+-      //TODO
++static void publish_attributes_now()
++{
++    if (!client.connected())
++        return;
++    StaticJsonDocument<256> doc;
++    doc["fw_version"] = FW_VERSION;
++    doc["mode"] = garden.autoMode ? "auto" : "manual";
++    doc["pump"] = (bool)garden.pump;
++    doc["fan"] = (bool)garden.fan;
++    doc["localIp"] = WiFi.localIP().toString();
++    doc["macAddress"] = WiFi.macAddress();
++    doc["wifi_channel"] = WiFi.channel();
++    String out;
++    serializeJson(doc, out);
++    client.publish(TOPIC_ATTRIBUTES, out.c_str());
++    attributesDirty = false;
++}
+ 
++static bool to_bool(JsonVariant v)
++{
++    if (v.is<bool>())
++        return v.as<bool>();
++    if (v.is<const char *>())
++    {
++        String s = v.as<String>();
++        s.toLowerCase();
++        return s == "true" || s == "1" || s == "on";
+     }
+-  } else {
+-    Serial.print("Unknown method: ");
+-    Serial.println(method);
+-  }
++    return v.as<int>() != 0;
+ }
+ 
++static String mode_json()
++{
++    return String("\"") + (garden.autoMode ? "auto" : "manual") + "\"";
++}
+ 
+-void setup_coreiot(){
+-
+-  //Serial.print("Connecting to WiFi...");
+-  //WiFi.begin(wifi_ssid, wifi_password);
+-  //while (WiFi.status() != WL_CONNECTED) {
+-  
+-  // while (isWifiConnected == false) {
+-  //   delay(500);
+-  //   Serial.print(".");
+-  // }
+-
+-  while(1){
+-    if (xSemaphoreTake(xBinarySemaphoreInternet, portMAX_DELAY)) {
+-      break;
++static void callback(char *topic, byte *payload, unsigned int length)
++{
++    String t(topic);
++    String requestId = t.substring(t.lastIndexOf('/') + 1);
++
++    StaticJsonDocument<256> doc;
++    DeserializationError error = deserializeJson(doc, payload, length);
++    if (error)
++    {
++        Serial.print("RPC parse failed: ");
++        Serial.println(error.c_str());
++        return;
+     }
+-    delay(500);
+-    Serial.print(".");
+-  }
+-
+-
+-  Serial.println(" Connected!");
+-
+-  client.setServer(CORE_IOT_SERVER.c_str(), CORE_IOT_PORT.toInt());
+-  client.setCallback(callback);
+ 
++    const char *method = doc["method"] | "";
++    JsonVariant params = doc["params"];
++    String reply = "null";
++    Serial.printf("RPC %s\n", method);
++
++    if (strcmp(method, "setPump") == 0)
++    {
++        // An explicit command overrides auto mode: switch to manual
++        garden_set_mode(false);
++        garden_set_pump(to_bool(params));
++        reply = garden.pump ? "true" : "false";
++        attributesDirty = true;
++    }
++    else if (strcmp(method, "setFan") == 0)
++    {
++        garden_set_mode(false);
++        garden_set_fan(to_bool(params));
++        reply = garden.fan ? "true" : "false";
++        attributesDirty = true;
++    }
++    else if (strcmp(method, "setMode") == 0)
++    {
++        String m = params.as<String>();
++        m.toLowerCase();
++        if (m == "auto" || m == "manual")
++            garden_set_mode(m == "auto");
++        reply = mode_json();
++        attributesDirty = true;
++    }
++    else if (strcmp(method, "getPump") == 0)
++        reply = garden.pump ? "true" : "false";
++    else if (strcmp(method, "getFan") == 0)
++        reply = garden.fan ? "true" : "false";
++    else if (strcmp(method, "getMode") == 0)
++        reply = mode_json();
++    else
++        Serial.println("Unknown RPC method");
++
++    if (t.indexOf("/request/") >= 0 && requestId.length() > 0)
++        client.publish((String(TOPIC_RPC_RESP) + requestId).c_str(), reply.c_str());
+ }
+ 
+-void coreiot_task(void *pvParameters){
+-
+-    setup_coreiot();
+-
+-    while(1){
++static bool mqtt_connect()
++{
++    String clientId = "garden-" + WiFi.macAddress();
++    // CoreIOT: username = device access token, empty password
++    if (client.connect(clientId.c_str(), CORE_IOT_TOKEN.c_str(), NULL))
++    {
++        Serial.println("Connected to CoreIOT");
++        client.subscribe(TOPIC_RPC_REQ);
++        attributesDirty = true;
++        return true;
++    }
++    Serial.printf("MQTT connect failed, rc=%d\n", client.state());
++    return false;
++}
+ 
+-        if (!client.connected()) {
+-            reconnect();
++void coreiot_task(void *pvParameters)
++{
++    // Wait for the WiFi task to signal an Internet connection
++    xSemaphoreTake(xBinarySemaphoreInternet, portMAX_DELAY);
++
++    client.setServer(CORE_IOT_SERVER.c_str(), CORE_IOT_PORT.toInt());
++    client.setCallback(callback);
++    client.setBufferSize(768);
++
++    uint32_t lastTelemetry = 0;
++    while (1)
++    {
++        if (CORE_IOT_TOKEN.isEmpty())
++        {
++            Serial.println("No CoreIOT token configured (secrets.h or web settings)");
++            vTaskDelay(pdMS_TO_TICKS(10000));
++            continue;
++        }
++        if (!client.connected())
++        {
++            if (!mqtt_connect())
++            {
++                vTaskDelay(pdMS_TO_TICKS(5000));
++                continue;
++            }
+         }
+         client.loop();
+ 
+-        // Sample payload, publish to 'v1/devices/me/telemetry'
+-        String payload = "{\"temperature\":" + String(glob_temperature) +  ",\"humidity\":" + String(glob_humidity) + "}";
+-        
+-        client.publish("v1/devices/me/telemetry", payload.c_str());
++        if (attributesDirty)
++            publish_attributes_now();
+ 
+-
+-        
+-        Serial.println("Published payload: " + payload);
+-        vTaskDelay(10000);  // Publish every 10 seconds
++        if (millis() - lastTelemetry >= TELEMETRY_PERIOD_MS)
++        {
++            lastTelemetry = millis();
++            String payload = garden_telemetry_json();
++            client.publish(TOPIC_TELEMETRY, payload.c_str());
++            Serial.println("Published: " + payload);
++        }
++        vTaskDelay(pdMS_TO_TICKS(50));
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/src/main.cpp b/src/main.cpp
+index 53b79dd..99bf12e 100644
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -13,18 +13,36 @@
+ #include "task_wifi.h"
+ #include "task_webserver.h"
+ #include "task_core_iot.h"
++#include "config.h"
++#include "garden.h"
++#include <Wire.h>
+ 
+ void setup()
+ {
+   Serial.begin(115200);
++  Serial.println("Smart Garden firmware v" FW_VERSION);
++  Wire.begin(I2C_SDA, I2C_SCL);
++  garden_init_pins();
+   check_info_File(0);
+ 
+   xTaskCreate(led_blinky, "Task LED Blink", 2048, NULL, 2, NULL);
+   xTaskCreate(neo_blinky, "Task NEO Blink", 2048, NULL, 2, NULL);
+   xTaskCreate(temp_humi_monitor, "Task TEMP HUMI Monitor", 2048, NULL, 2, NULL);
+   // xTaskCreate(main_server_task, "Task Main Server" ,8192  ,NULL  ,2 , NULL);
+-  // xTaskCreate( tiny_ml_task, "Tiny ML Task" ,2048  ,NULL  ,2 , NULL);
+-  xTaskCreate(coreiot_task, "CoreIOT Task" ,4096  ,NULL  ,2 , NULL);
++#if ENABLE_TINYML
++  // tinyml.cpp is excluded in platformio.ini; enable both together
++  // xTaskCreate(tiny_ml_task, "Tiny ML Task", 2048, NULL, 2, NULL);
++#endif
++#if ENABLE_RS485
++  // RS485 task unused in this project
++#endif
++  xTaskCreate(sensors_task, "Task Sensors", 2048, NULL, 2, NULL);
++  xTaskCreate(control_task, "Task Control", 2048, NULL, 2, NULL);
++  xTaskCreate(lcd_task, "Task LCD", 3072, NULL, 1, NULL);
++  xTaskCreate(coreiot_task, "CoreIOT Task" ,8192  ,NULL  ,2 , NULL);
++#if ENABLE_ESPNOW
++  xTaskCreate(espnow_task, "Task ESP-NOW", 3072, NULL, 2, NULL);
++#endif
+   // xTaskCreate(Task_Toogle_BOOT, "Task_Toogle_BOOT", 4096, NULL, 2, NULL);
+ }
+ 
+diff --git a/src/task_check_info.cpp b/src/task_check_info.cpp
+index 50c4baf..e6633c9 100644
+--- a/src/task_check_info.cpp
++++ b/src/task_check_info.cpp
+@@ -1,4 +1,21 @@
+ #include "task_check_info.h"
++#include "config.h"
++
++// Fill empty settings from secrets.h / CoreIOT defaults (saved config wins)
++static void apply_default_settings()
++{
++  if (WIFI_SSID.isEmpty() && strlen(SECRET_WIFI_SSID) > 0)
++  {
++    WIFI_SSID = SECRET_WIFI_SSID;
++    WIFI_PASS = SECRET_WIFI_PASS;
++  }
++  if (CORE_IOT_TOKEN.isEmpty())
++    CORE_IOT_TOKEN = SECRET_COREIOT_TOKEN;
++  if (CORE_IOT_SERVER.isEmpty())
++    CORE_IOT_SERVER = COREIOT_DEFAULT_HOST;
++  if (CORE_IOT_PORT.isEmpty())
++    CORE_IOT_PORT = COREIOT_DEFAULT_PORT;
++}
+ 
+ void Load_info_File()
+ {
+@@ -68,6 +85,7 @@ bool check_info_File(bool check)
+       return false;
+     }
+     Load_info_File();
++    apply_default_settings();
+   }
+   
+   if (WIFI_SSID.isEmpty() && WIFI_PASS.isEmpty())
+diff --git a/src/task_webserver.cpp b/src/task_webserver.cpp
+index f7fd1db..9e53dac 100644
+--- a/src/task_webserver.cpp
++++ b/src/task_webserver.cpp
+@@ -1,4 +1,5 @@
+ #include "task_webserver.h"
++#include "garden.h"
+ 
+ AsyncWebServer server(80);
+ AsyncWebSocket ws("/ws");
+@@ -46,8 +47,33 @@ void connnectWSV()
+ {
+     ws.onEvent(onEvent);
+     server.addHandler(&ws);
++    // "/" shows the garden dashboard once on the LAN; in AP mode it shows the WiFi setup page
+     server.on("/", HTTP_GET, [](AsyncWebServerRequest *request)
++              { request->send(LittleFS, WiFi.getMode() == WIFI_AP ? "/index.html" : "/garden.html", "text/html"); });
++    server.on("/settings", HTTP_GET, [](AsyncWebServerRequest *request)
+               { request->send(LittleFS, "/index.html", "text/html"); });
++    server.on("/garden", HTTP_GET, [](AsyncWebServerRequest *request)
++              { request->send(LittleFS, "/garden.html", "text/html"); });
++    // T07: JSON state + control endpoints for the garden page
++    server.on("/api/state", HTTP_GET, [](AsyncWebServerRequest *request)
++              { request->send(200, "application/json", garden_state_json()); });
++    server.on("/api/cmd", HTTP_POST, [](AsyncWebServerRequest *request)
++              {
++        // Form fields: pump=0|1, fan=0|1, mode=auto|manual
++        if (request->hasParam("mode", true))
++            garden_set_mode(request->getParam("mode", true)->value() == "auto");
++        if (request->hasParam("pump", true))
++        {
++            garden_set_mode(false);
++            garden_set_pump(request->getParam("pump", true)->value() == "1");
++        }
++        if (request->hasParam("fan", true))
++        {
++            garden_set_mode(false);
++            garden_set_fan(request->getParam("fan", true)->value() == "1");
++        }
++        coreiot_publish_attributes();
++        request->send(200, "application/json", garden_state_json()); });
+     server.on("/script.js", HTTP_GET, [](AsyncWebServerRequest *request)
+               { request->send(LittleFS, "/script.js", "application/javascript"); });
+     server.on("/styles.css", HTTP_GET, [](AsyncWebServerRequest *request)
+diff --git a/src/task_wifi.cpp b/src/task_wifi.cpp
+index f0ca826..e502d02 100644
+--- a/src/task_wifi.cpp
++++ b/src/task_wifi.cpp
+@@ -30,6 +30,8 @@ void startSTA()
+     {
+         vTaskDelay(100 / portTICK_PERIOD_MS);
+     }
++    isWifiConnected = true;
++    Serial.printf("WiFi connected, IP %s, channel %d\n", WiFi.localIP().toString().c_str(), WiFi.channel());
+     //Give a semaphore here
+     xSemaphoreGive(xBinarySemaphoreInternet);
+ }
+diff --git a/src/temp_humi_monitor.cpp b/src/temp_humi_monitor.cpp
+index 3b4d2b3..e5fa589 100644
+--- a/src/temp_humi_monitor.cpp
++++ b/src/temp_humi_monitor.cpp
+@@ -1,12 +1,10 @@
+ #include "temp_humi_monitor.h"
+ DHT20 dht20;
+-LiquidCrystal_I2C lcd(33,16,2);
+ 
+ 
+ void temp_humi_monitor(void *pvParameters){
+ 
+-    Wire.begin(11, 12);
+-    Serial.begin(115200);
++    // Wire.begin() is called once in setup() (main.cpp)
+     dht20.begin();
+ 
+     while (1){

@@ -1,0 +1,56 @@
+#ifndef __CONFIG_H__
+#define __CONFIG_H__
+
+// Central configuration for the Smart Garden firmware (node1).
+
+#define FW_VERSION "1.0.0"
+
+// ---- Feature flags (1 = task enabled) ----
+#define ENABLE_RS485 0   // teacher RS485 task, unused in this project
+#define ENABLE_TINYML 0  // teacher TinyML task, excluded in platformio.ini
+#define ENABLE_ESPNOW 1  // receive data from node2
+
+// ---- I2C / on-board peripherals ----
+#define I2C_SDA 11
+#define I2C_SCL 12
+#define LCD_ADDR 33  // 0x21 decimal 33
+
+// ---- Grove ports: GPIOs are placeholders ----
+// TODO: confirm on board (Grove D = white, Grove A = yellow)
+#define SOIL_PIN 1    // TODO: confirm on board (analog, Grove A)
+#define LIGHT_PIN 2   // TODO: confirm on board (analog, Grove A)
+#define PUMP_PIN 6    // TODO: confirm on board (relay, Grove D)
+#define FAN_PIN 7     // TODO: confirm on board (relay, Grove D)
+#define RELAY_ACTIVE_HIGH 1  // set 0 if the relay module is active-low
+
+// ---- Soil moisture calibration (raw 12-bit ADC) ----
+#define SOIL_RAW_DRY 3200  // TODO: calibrate: raw value in dry air
+#define SOIL_RAW_WET 1400  // TODO: calibrate: raw value in water
+// ---- Light calibration (raw 12-bit ADC) ----
+#define LIGHT_RAW_DARK 0
+#define LIGHT_RAW_BRIGHT 4095
+
+// ---- Local auto-mode thresholds ----
+#define SOIL_PUMP_ON_BELOW 30.0f   // % soil moisture
+#define SOIL_PUMP_OFF_ABOVE 60.0f
+#define TEMP_FAN_ON_ABOVE 33.0f    // deg C
+#define TEMP_FAN_OFF_BELOW 31.0f
+
+// ---- Timing (ms) ----
+#define SENSOR_PERIOD_MS 1000
+#define CONTROL_PERIOD_MS 500
+#define TELEMETRY_PERIOD_MS 5000
+#define LCD_PAGE_PERIOD_MS 3000
+
+// ---- CoreIOT defaults (token/WiFi come from secrets.h) ----
+#define COREIOT_DEFAULT_HOST "app.coreiot.io"
+#define COREIOT_DEFAULT_PORT "1883"
+
+// Secrets: real file is git-ignored, falls back to the example.
+#if __has_include("secrets.h")
+#include "secrets.h"
+#else
+#include "secrets.example.h"
+#endif
+
+#endif
