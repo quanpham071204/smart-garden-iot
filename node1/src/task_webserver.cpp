@@ -60,6 +60,9 @@ void connnectWSV()
     server.on("/api/cmd", HTTP_POST, [](AsyncWebServerRequest *request)
               {
         // Form fields: pump=0|1, fan=0|1, mode=auto|manual
+        // Same login as /update when SECRET_OTA_PASS is set in secrets.h (empty = open, lab demo)
+        if (strlen(SECRET_OTA_PASS) > 0 && !request->authenticate(SECRET_OTA_USER, SECRET_OTA_PASS))
+            return request->requestAuthentication();
         if (request->hasParam("mode", true))
             garden_set_mode(request->getParam("mode", true)->value() == "auto");
         if (request->hasParam("pump", true))

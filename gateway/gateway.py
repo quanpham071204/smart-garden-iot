@@ -9,15 +9,18 @@ Local devices can POST  /ingest  {"device": "...", "data": {...}}  to feed real 
 """
 import argparse
 import csv
+import hmac
 import json
 import os
 import random
+import smtplib
 import threading
+from email.message import EmailMessage
 import time
 from pathlib import Path
 
 import paho.mqtt.client as mqtt
-from flask import Flask, jsonify, request
+from flask import Flask, Response, jsonify, request
 
 from anomaly import ZScoreDetector
 
@@ -57,6 +60,43 @@ def log_event(device, event, key="", value="", detail=""):
             w.writerow([time.strftime("%Y-%m-%d %H:%M:%S"), device, event, key, value, detail])
 
 
+ALERT_COOLDOWN_S = 600      # at most one e-mail per device+key every 10 minutes
+CRITICAL_TEMP = 35.0        # same threshold as the CoreIOT "High Temperature" alarm (T13)
+_last_alert = {}
+
+
+def send_alert(device, key, value, reason):
+    """E-mail an alert (T13). Needs SMTP_HOST and ALERT_TO; silently skipped otherwise."""
+    host, to = os.environ.get("SMTP_HOST", ""), os.environ.get("ALERT_TO", "")
+    if not host or not to:
+        return
+    now = time.time()
+    with log_lock:
+        if now - _last_alert.get((device, key), 0) < ALERT_COOLDOWN_S:
+            return
+        _last_alert[(device, key)] = now
+
+    def worker():
+        try:
+            msg = EmailMessage()
+            msg["Subject"] = f"[Smart Garden] {reason}: {device} {key}={value}"
+            msg["From"] = os.environ.get("SMTP_FROM", os.environ.get("SMTP_USER", "garden@localhost"))
+            msg["To"] = to
+            msg.set_content(f"{reason}\nDevice: {device}\n{key} = {value}\nTime: {time.strftime('%Y-%m-%d %H:%M:%S')}\n")
+            port = int(os.environ.get("SMTP_PORT", "587"))
+            with smtplib.SMTP(host, port, timeout=15, local_hostname="smart-garden") as s:
+                if os.environ.get("SMTP_TLS", "1") == "1":
+                    s.starttls()
+                if os.environ.get("SMTP_USER"):
+                    s.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASS", ""))
+                s.send_message(msg)
+            log_event(device, "email", key, value, f"sent to {to}")
+        except Exception as e:  # network/auth errors must never stop the gateway
+            log_event(device, "email", key, value, f"failed: {type(e).__name__}")
+
+    threading.Thread(target=worker, daemon=True).start()
+
+
 def ensure_device(name):
     if name not in devices:
         devices[name] = {"values": {}, "outputs": {"pump": False, "fan": False, "mode": "auto"},
@@ -80,6 +120,10 @@ def handle_data(name, values):
                 if is_anom:
                     anomalies.append(key)
                     log_event(name, "anomaly", key, values[key], f"z={z:.2f} mean={mean:.2f} std={std:.2f}")
+                    send_alert(name, key, values[key], "Anomaly detected")
+        t = values.get("temperature")
+        if isinstance(t, (int, float)) and t > CRITICAL_TEMP:
+            send_alert(name, "temperature", t, "Critical temperature")
         dev["anomaly"] = bool(anomalies)
         out_values = dict(values)
         out_values["pump"] = dev["outputs"]["pump"]
@@ -203,6 +247,20 @@ async function load(){
  document.getElementById('t').innerHTML=h;}
 load();setInterval(load,2000);
 </script></body></html>"""
+
+
+@app.before_request
+def require_login():
+    """HTTP Basic login for the UI, /api/cmd and /ingest when WEB_PASS is set (empty = open)."""
+    pw = os.environ.get("WEB_PASS", "")
+    if not pw:
+        return None
+    a = request.authorization
+    user_ok = a is not None and hmac.compare_digest(a.username or "", os.environ.get("WEB_USER", "admin"))
+    pass_ok = a is not None and hmac.compare_digest(a.password or "", pw)
+    if user_ok and pass_ok:
+        return None
+    return Response("Login required", 401, {"WWW-Authenticate": 'Basic realm="Smart Garden"'})
 
 
 @app.get("/")
