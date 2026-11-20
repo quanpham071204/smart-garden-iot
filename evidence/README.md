@@ -6,6 +6,7 @@ Chụp 19/11/2026 từ CoreIOT, thiết bị giả `tools/sim_device.py --demo` 
 |---|---|---|
 | `T11_T12_dashboard_pump_on_soil_rising.jpg` | T11, T12 | Dashboard: biểu đồ 4 key, công tắc Pump bật, thẻ giá trị; đường đất tăng từ 20 lên khoảng 65 trong lúc bơm bật |
 | `T12_T13_rulechain_v2_diagram.jpg` | T12, T13 | `Garden Rule Chain v2`: soil<30 → setPump true, soil>60 → setPump false, temp>33 → setFan true, temp<31 → setFan false, temp>35 → create alarm, nhánh RPC từ dashboard |
+| `T12_T13_rulechain_v3_diagram.jpg` | T12, T13 | `Garden Rule Chain v3` (bản dùng cho báo cáo): thêm điều kiện theo trạng thái bơm/quạt và nhánh `temp < 33` → clear alarm |
 | `T13_alarm_high_temperature_critical.jpg` | T13 | Alarm "High Temperature", mức Critical, của `GARDEN_NODE1` |
 | `T12_rpc_log_manual_mode.txt` | T12 | Log thiết bị giả `--demo --manual` với `Garden Rule Chain v3` (20/11/2026): đúng 4 lệnh `setPump True`, `setPump False`, `setFan True`, `setFan False`, mỗi lệnh một lần khi trạng thái cần đổi. Thiết bị giả ở chế độ manual nên không tự đổi bơm/quạt: lệnh đến từ RuleChain |
 
