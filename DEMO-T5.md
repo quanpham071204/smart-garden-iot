@@ -41,7 +41,7 @@ $PIO device monitor -d node1       # dòng [sensors] soilRaw=... để hiệu ch
 
 ## Bước OTA CoreIOT (C5b, T14 100%, thầy Hưng: board tự tải về)
 Làm sau C5 vì board phải đang chạy bản 1.0.0 nối CoreIOT.
-- [ ] Mở `node1/include/config.h`, đổi `FW_VERSION` thành `"1.0.1"` **trước khi build** (quên bước này thì board khởi động lại vẫn báo 1.0.0 và tải lặp mãi).
+- [ ] Mở `node1/include/config.h`, đổi `FW_VERSION` thành `"1.0.1"` **trước khi build** (quên bước này thì board khởi động lại vẫn báo 1.0.0; chốt chặn trong code ngăn tải lặp, nhưng `fw_state` sẽ báo FAILED "already flashed this version").
 - [ ] `$PIO run -d node1` → file `.pio/build/yolo_uno/firmware.bin` (không cần nạp qua cáp).
 - [ ] CoreIOT → OTA updates → Add package: Title `smart-garden` (đúng `FW_TITLE`), Version `1.0.1`, Type Firmware, upload `firmware.bin`, checksum SHA256 (để trống cho CoreIOT tự tính).
 - [ ] Gán gói cho thiết bị `GARDEN_NODE1` (Device profile → Firmware, hoặc sửa thiết bị → Assigned firmware).

@@ -1,6 +1,7 @@
 #include "coreiot.h"
 #include "garden.h"
 #include <Update.h>
+#include <Preferences.h>
 #include <mbedtls/md.h>
 
 // CoreIOT / ThingsBoard MQTT client (PubSubClient). Server, port and token
@@ -67,6 +68,30 @@ struct OtaState
 };
 static OtaState ota;
 
+// Loop guard: the version flashed by the last successful OTA is stored in NVS.
+// If CoreIOT still offers that version after the restart but the running
+// FW_VERSION differs (package built without bumping FW_VERSION), do not
+// download it again and again.
+static String ota_tried_get()
+{
+    Preferences p;
+    p.begin("ota", true);
+    String v = p.getString("tried", "");
+    p.end();
+    return v;
+}
+
+static void ota_tried_set(const String &v)
+{
+    Preferences p;
+    p.begin("ota", false);
+    if (v.isEmpty())
+        p.remove("tried");
+    else
+        p.putString("tried", v);
+    p.end();
+}
+
 static void ota_report(const char *state, const char *err = nullptr)
 {
     if (!client.connected())
@@ -97,6 +122,7 @@ static void ota_fail(const char *why)
     Update.abort();
     ota_free_hash();
     ota.active = false;
+    ota_tried_set("");
     ota_report("FAILED", why);
 }
 
@@ -182,6 +208,7 @@ static void ota_on_chunk(byte *payload, unsigned int length)
         return ota_fail("Update.end failed");
     ota_free_hash();
     ota.active = false;
+    ota_tried_set(ota.version);
     ota_report("UPDATING");
     client.loop();
     vTaskDelay(pdMS_TO_TICKS(500));
@@ -199,11 +226,17 @@ static void ota_on_attributes(byte *payload, unsigned int length)
     String version = src["fw_version"].as<String>();
     if (version == FW_VERSION)
     {
+        ota_tried_set("");
         ota_report("UPDATED");
         return;
     }
     if (ota.active)
         return;
+    if (ota_tried_get() == version)
+    {
+        ota_report("FAILED", "already flashed this version but FW_VERSION differs: bump FW_VERSION in config.h and rebuild the package");
+        return;
+    }
     size_t size = src["fw_size"] | 0;
     if (size == 0)
         return;

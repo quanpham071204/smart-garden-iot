@@ -64,7 +64,7 @@ $PIO run -d node2 && $PIO run -d node2 -t upload
 
 ### OTA từ CoreIOT (T14, theo yêu cầu thầy Hưng: board tự tải về)
 
-Trên CoreIOT: OTA updates → thêm gói firmware (Title `smart-garden`, Version `1.0.1`, tải `firmware.bin` build với `FW_VERSION "1.0.1"`) → gán cho thiết bị (Device profile hoặc từng thiết bị). Board nhận shared attributes `fw_title/fw_version/fw_size/fw_checksum`, thấy version khác `FW_VERSION` thì tải từng khối 4096 byte qua MQTT (`v2/fw/request/<id>/chunk/<n>`), kiểm checksum (SHA256/MD5), ghi flash rồi khởi động lại. Trạng thái báo qua telemetry `fw_state` (DOWNLOADING, DOWNLOADED, VERIFIED, UPDATING, UPDATED, FAILED) và `current_fw_*`. Code: `node1/src/coreiot.cpp` (khối OTA). Chưa chạy thử trên board thật.
+Trên CoreIOT: OTA updates → thêm gói firmware (Title `smart-garden`, Version `1.0.1`, tải `firmware.bin` build với `FW_VERSION "1.0.1"`) → gán cho thiết bị (Device profile hoặc từng thiết bị). Board nhận shared attributes `fw_title/fw_version/fw_size/fw_checksum`, thấy version khác `FW_VERSION` thì tải từng khối 4096 byte qua MQTT (`v2/fw/request/<id>/chunk/<n>`), kiểm checksum (SHA256/MD5), ghi flash rồi khởi động lại. Trạng thái báo qua telemetry `fw_state` (DOWNLOADING, DOWNLOADED, VERIFIED, UPDATING, UPDATED, FAILED) và `current_fw_*`. Code: `node1/src/coreiot.cpp` (khối OTA). Có chốt chặn chống tải lặp: version vừa nạp được lưu trong NVS; nếu sau khi khởi động lại CoreIOT vẫn đưa đúng version đó mà `FW_VERSION` khác (quên đổi trước khi build) thì board báo FAILED thay vì tải lại. Chưa chạy thử trên board thật.
 
 ### Demo OTA cục bộ bằng ElegantOTA (T14, 50%)
 
