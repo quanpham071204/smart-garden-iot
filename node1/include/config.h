@@ -3,6 +3,7 @@
 
 // Central configuration for the Smart Garden firmware (node1).
 
+#define FW_TITLE "smart-garden"
 #define FW_VERSION "1.0.0"
 
 // ---- Feature flags (1 = task enabled) ----

@@ -62,7 +62,11 @@ $PIO run -d node2 && $PIO run -d node2 -t upload
 - Auto: bơm bật khi đất < 30 %, tắt khi > 60 %; quạt bật khi nhiệt độ > 33, tắt khi < 31 (đổi trong `config.h`).
 - Web: `http://<IP board>/` (dashboard; ở chế độ AP thì ra trang cài WiFi), `/settings`, `/update` (OTA).
 
-### Demo OTA (T14)
+### OTA từ CoreIOT (T14, theo yêu cầu thầy Hưng: board tự tải về)
+
+Trên CoreIOT: OTA updates → thêm gói firmware (Title `smart-garden`, Version `1.0.1`, tải `firmware.bin` build với `FW_VERSION "1.0.1"`) → gán cho thiết bị (Device profile hoặc từng thiết bị). Board nhận shared attributes `fw_title/fw_version/fw_size/fw_checksum`, thấy version khác `FW_VERSION` thì tải từng khối 4096 byte qua MQTT (`v2/fw/request/<id>/chunk/<n>`), kiểm checksum (SHA256/MD5), ghi flash rồi khởi động lại. Trạng thái báo qua telemetry `fw_state` (DOWNLOADING, DOWNLOADED, VERIFIED, UPDATING, UPDATED, FAILED) và `current_fw_*`. Code: `node1/src/coreiot.cpp` (khối OTA). Chưa chạy thử trên board thật.
+
+### Demo OTA cục bộ bằng ElegantOTA (T14, 50%)
 
 Đổi `FW_VERSION` trong `config.h` (ví dụ "1.0.1"), `pio run -d node1`, mở `http://<IP>/update`, chọn `.pio/build/yolo_uno/firmware.bin`. Phiên bản mới hiện ở Serial lúc khởi động và trong telemetry `fw_version`.
 
