@@ -35,8 +35,20 @@ $PIO device monitor -d node1       # dòng [sensors] soilRaw=... để hiệu ch
 | C3 | T13 | Hơ nóng DHT20 > 35 °C | Alarm hiện trên CoreIOT |
 | C4 | T07 | Điện thoại vào `http://<IP board>/`, bật/tắt quạt | Số liệu thật, quạt đổi trạng thái |
 | C5 | T14 | Serial in `1.0.0`; đổi `FW_VERSION`="1.0.1", build, upload `.pio/build/yolo_uno/firmware.bin` ở `/update` | Board khởi động lại, Serial in `1.0.1` |
+| C5b | T14 (100%) | **OTA từ CoreIOT**, làm theo mục "Bước OTA CoreIOT" bên dưới | `fw_state` chạy DOWNLOADING → UPDATED trên CoreIOT; Serial in `1.0.1` |
 | C6 | T06 | Che cảm biến trên Yolo:Bit | Nút 1 nhận ESP-NOW, LCD/telemetry `node2_*` đổi |
 | C7 | T08/T09/T10/N06 | `python gateway/gateway.py` (có thể ở nhà) | Giao diện `http://localhost:5000`, anomaly, `logs/events.csv` |
+
+## Bước OTA CoreIOT (C5b, T14 100%, thầy Hưng: board tự tải về)
+Làm sau C5 vì board phải đang chạy bản 1.0.0 nối CoreIOT.
+- [ ] Mở `node1/include/config.h`, đổi `FW_VERSION` thành `"1.0.1"` **trước khi build** (quên bước này thì board khởi động lại vẫn báo 1.0.0 và tải lặp mãi).
+- [ ] `$PIO run -d node1` → file `.pio/build/yolo_uno/firmware.bin` (không cần nạp qua cáp).
+- [ ] CoreIOT → OTA updates → Add package: Title `smart-garden` (đúng `FW_TITLE`), Version `1.0.1`, Type Firmware, upload `firmware.bin`, checksum SHA256 (để trống cho CoreIOT tự tính).
+- [ ] Gán gói cho thiết bị `GARDEN_NODE1` (Device profile → Firmware, hoặc sửa thiết bị → Assigned firmware).
+- [ ] Mở `$PIO device monitor -d node1`: thấy `OTA: downloading 1.0.1`, rồi `OTA state: VERIFIED`, `UPDATING`, board khởi động lại, Serial in `1.0.1`, `OTA state: UPDATED`.
+- [ ] Quay màn hình CoreIOT (Latest telemetry: `fw_state`, `current_fw_version`) và Serial; chụp trang OTA updates và ảnh Serial cho báo cáo.
+- Lỗi thường gặp: `fw_state` = FAILED + `fw_error` (checksum, flash, timeout 30 s) → đọc `fw_error`; không thấy `OTA: downloading` → gói chưa gán đúng thiết bị hoặc `fw_version` trùng bản đang chạy.
+- Chưa chạy thử trên board thật: nếu hỏng giao thức thì sửa `node1/src/coreiot.cpp` (khối OTA), vẫn còn C5 (ElegantOTA, 50%) làm phương án dự phòng.
 
 Sau mỗi clip: chụp màn hình dashboard, Serial, RuleChain để dán vào báo cáo.
 
