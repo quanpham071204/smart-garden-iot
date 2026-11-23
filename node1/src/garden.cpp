@@ -27,9 +27,9 @@ static Node2Snap node2_snapshot()
     return s;
 }
 
-static void write_relay(uint8_t pin, bool on)
+static void write_relay(uint8_t pin, bool on, bool activeHigh)
 {
-    digitalWrite(pin, (on == (RELAY_ACTIVE_HIGH != 0)) ? HIGH : LOW);
+    digitalWrite(pin, (on == activeHigh) ? HIGH : LOW);
 }
 
 void garden_init_pins()
@@ -45,13 +45,13 @@ void garden_init_pins()
 void garden_set_pump(bool on)
 {
     garden.pump = on;
-    write_relay(PUMP_PIN, on);
+    write_relay(PUMP_PIN, on, PUMP_ACTIVE_HIGH != 0);
 }
 
 void garden_set_fan(bool on)
 {
     garden.fan = on;
-    write_relay(FAN_PIN, on);
+    write_relay(FAN_PIN, on, FAN_ACTIVE_HIGH != 0);
 }
 
 void garden_set_mode(bool autoMode)

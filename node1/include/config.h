@@ -23,6 +23,14 @@
 #define PUMP_PIN 6    // TODO: confirm on board (relay, Grove D)
 #define FAN_PIN 7     // TODO: confirm on board (relay, Grove D)
 #define RELAY_ACTIVE_HIGH 1  // set 0 if the relay module is active-low
+// Per-output polarity (kit: pump via USB switch module, fan via fan module, not both relays).
+// Default to RELAY_ACTIVE_HIGH; set 0 for an output that switches on a LOW level.
+#ifndef PUMP_ACTIVE_HIGH
+#define PUMP_ACTIVE_HIGH RELAY_ACTIVE_HIGH
+#endif
+#ifndef FAN_ACTIVE_HIGH
+#define FAN_ACTIVE_HIGH RELAY_ACTIVE_HIGH
+#endif
 
 // ---- Soil moisture calibration (raw 12-bit ADC) ----
 #define SOIL_RAW_DRY 3200  // TODO: calibrate: raw value in dry air

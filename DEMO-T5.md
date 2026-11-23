@@ -12,9 +12,12 @@
 ## Bước A: tra chân (20 phút)
 1. `$PIO run -d tools/pinscan -t upload`, rồi `$PIO device monitor -d tools/pinscan`.
 2. Cắm cảm biến đất vào cổng vàng A đầu tiên, chạm tay/nhúng nước: chân nào đổi số mạnh là `SOIL_PIN`. Lặp với cảm biến ánh sáng (che tay) → `LIGHT_PIN`.
-3. Cắm relay vào cổng trắng D, gõ `h<pin>` / `l<pin>` lần lượt cho đến khi relay kêu tách → `PUMP_PIN`; cổng D còn lại → `FAN_PIN`.
+3. Kit chỉ có **1 relay** nên nối như sau (đã đối chiếu ảnh hộp, chưa thử trên board):
+   - **Bơm**: cắm cáp USB của bơm vào module **công tắc USB** (2 cổng USB ra); cấp nguồn cho module bằng củ sạc hoặc sạc dự phòng riêng (không lấy từ board). Cắm dây Grove của module vào cổng trắng D, gõ `h<pin>` / `l<pin>` đến khi bơm chạy → `PUMP_PIN`.
+   - **Quạt**: module quạt mini vào cổng trắng D còn lại, gõ `h<pin>` / `l<pin>` đến khi quạt quay → `FAN_PIN`.
+   - Relay mini: dự phòng (thay công tắc USB nếu nó không đóng ngắt được).
 4. Chụp ảnh bảng "cổng → GPIO", sửa `node1/include/config.h`.
-5. Nếu relay đóng khi gõ `l<pin>` thì đặt `RELAY_ACTIVE_HIGH 0`.
+5. Nếu bơm/quạt chạy khi gõ `l<pin>` thì đặt `PUMP_ACTIVE_HIGH 0` hoặc `FAN_ACTIVE_HIGH 0` (riêng từng đầu ra); `RELAY_ACTIVE_HIGH 0` đổi cả hai.
 6. Nếu LCD trắng: đổi `LCD_ADDR` từ 33 (0x21) sang 39 (0x27).
 
 ## Bước B: nạp node1
