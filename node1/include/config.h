@@ -18,8 +18,8 @@
 
 // ---- Grove ports: GPIOs are placeholders ----
 // TODO: confirm on board (Grove D = white, Grove A = yellow)
-#define SOIL_PIN 1    // TODO: confirm on board (analog, Grove A)
-#define LIGHT_PIN 2   // TODO: confirm on board (analog, Grove A)
+#define SOIL_PIN 1    // confirmed with pinscan 2026-11-23: GPIO1 jumps 0 -> ~2450 when the probe is dipped in water
+#define LIGHT_PIN 2   // confirmed with pinscan_stats 2026-11-23: GPIO2 = 3806 in light, 199 covered (second yellow port)
 #define PUMP_PIN 6    // TODO: confirm on board (relay, Grove D)
 #define FAN_PIN 7     // TODO: confirm on board (relay, Grove D)
 #define RELAY_ACTIVE_HIGH 1  // set 0 if the relay module is active-low
@@ -33,11 +33,11 @@
 #endif
 
 // ---- Soil moisture calibration (raw 12-bit ADC) ----
-#define SOIL_RAW_DRY 3200  // TODO: calibrate: raw value in dry air
-#define SOIL_RAW_WET 1400  // TODO: calibrate: raw value in water
+#define SOIL_RAW_DRY 0     // raw value in dry air (pinscan 2026-11-23: 0; the probe output rises with moisture)
+#define SOIL_RAW_WET 2450  // raw value in water (pinscan: 2250-2775, median ~2450); re-check with [sensors] soilRaw
 // ---- Light calibration (raw 12-bit ADC) ----
-#define LIGHT_RAW_DARK 0
-#define LIGHT_RAW_BRIGHT 4095
+#define LIGHT_RAW_DARK 199   // raw value when covered (pinscan_stats 2026-11-23)
+#define LIGHT_RAW_BRIGHT 3806  // raw value in room light; the sensor output rises with light
 
 // ---- Local auto-mode thresholds ----
 #define SOIL_PUMP_ON_BELOW 30.0f   // % soil moisture
