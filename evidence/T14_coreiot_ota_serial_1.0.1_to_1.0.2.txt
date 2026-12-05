@@ -1,0 +1,113 @@
+OTA: downloading 1.0.2 (1319440 bytes) from CoreIOT
+OTA state: DOWNLOADING
+[sensors] soilRaw=0 lightRaw=2717
+Humidity: 44.66%  Temperature: 28.03°C
+[sensors] soilRaw=0 lightRaw=2705
+[sensors] soilRaw=0 lightRaw=2715
+[sensors] soilRaw=0 lightRaw=2712
+Humidity: 44.69%  Temperature: 28.03°C
+[sensors] soilRaw=0 lightRaw=2719
+[sensors] soilRaw=0 lightRaw=2712
+Humidity: 44.85%  Temperature: 28.05°C
+[sensors] soilRaw=0 lightRaw=2716
+[sensors] soilRaw=0 lightRaw=2720
+[sensors] soilRaw=0 lightRaw=2708
+Humidity: 44.95%  Temperature: 28.05°C
+[sensors] soilRaw=0 lightRaw=2715
+[sensors] soilRaw=0 lightRaw=2713
+Humidity: 44.99%  Temperature: 28.05°C
+[sensors] soilRaw=0 lightRaw=2721
+[sensors] soilRaw=0 lightRaw=2714
+[sensors] soilRaw=0 lightRaw=2712
+Humidity: 44.64%  Temperature: 28.07°C
+[sensors] soilRaw=0 lightRaw=2711
+[sensors] soilRaw=0 lightRaw=2704
+Humidity: 44.63%  Temperature: 28.08°C
+[sensors] soilRaw=0 lightRaw=2713
+[sensors] soilRaw=0 lightRaw=2716
+[sensors] soilRaw=0 lightRaw=2708
+Humidity: 44.76%  Temperature: 28.09°C
+[sensors] soilRaw=0 lightRaw=2713
+[sensors] soilRaw=0 lightRaw=2714
+Humidity: 44.88%  Temperature: 28.08°C
+[sensors] soilRaw=0 lightRaw=2713
+[sensors] soilRaw=0 lightRaw=2704
+[sensors] soilRaw=0 lightRaw=2714
+Humidity: 45.38%  Temperature: 28.07°C
+[sensors] soilRaw=0 lightRaw=2707
+[sensors] soilRaw=0 lightRaw=2722
+Humidity: 45.03%  Temperature: 28.09°C
+[sensors] soilRaw=0 lightRaw=2713
+[sensors] soilRaw=0 lightRaw=2711
+[sensors] soilRaw=0 lightRaw=2714
+Humidity: 45.06%  Temperature: 28.09°C
+[sensors] soilRaw=0 lightRaw=2719
+[sensors] soilRaw=0 lightRaw=2709
+Humidity: 45.88%  Temperature: 28.10°C
+[sensors] soilRaw=0 lightRaw=2720
+[sensors] soilRaw=0 lightRaw=2715
+[sensors] soilRaw=0 lightRaw=2709
+Humidity: 45.92%  Temperature: 28.12°C
+[sensors] soilRaw=0 lightRaw=2709
+[sensors] soilRaw=0 lightRaw=2714
+Humidity: 45.09%  Temperature: 28.11°C
+[sensors] soilRaw=0 lightRaw=2723
+[sensors] soilRaw=0 lightRaw=2716
+[sensors] soilRaw=0 lightRaw=2714
+Humidity: 44.87%  Temperature: 28.11°C
+[sensors] soilRaw=0 lightRaw=2715
+[sensors] soilRaw=0 lightRaw=2726
+Humidity: 44.91%  Temperature: 28.11°C
+[sensors] soilRaw=0 lightRaw=2739
+[sensors] soilRaw=0 lightRaw=2742
+[sensors] soilRaw=0 lightRaw=2734
+Humidity: 44.86%  Temperature: 28.11°C
+[sensors] soilRaw=0 lightRaw=2732
+[sensors] soilRaw=0 lightRaw=2729
+Humidity: 44.60%  Temperature: 28.12°C
+[sensors] soilRaw=0 lightRaw=2732
+[sensors] soilRaw=0 lightRaw=2734
+[sensors] soilRaw=0 lightRaw=2735
+Humidity: 44.68%  Temperature: 28.09°C
+[sensors] soilRaw=0 lightRaw=2728
+[sensors] soilRaw=0 lightRaw=2729
+[sensors] soilRaw=0 lightRaw=2732
+Humidity: 44.91%  Temperature: 28.08°C
+[sensors] soilRaw=0 lightRaw=2733
+[sensors] soilRaw=0 lightRaw=2737
+Humidity: 44.89%  Temperature: 28.07°C
+[sensors] soilRaw=0 lightRaw=2731
+[sensors] soilRaw=0 lightRaw=2736
+[sensors] soilRaw=0 lightRaw=2736
+Humidity: 44.87%  Temperature: 28.08°C
+[sensors] soilRaw=5 lightRaw=2732
+OTA state: DOWNLOADED
+OTA state: VERIFIED
+OTA state: UPDATING
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037d63d
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+Smart Garden firmware v1.0.2
+Humidity: 0.00%  Temperature: 0.00°C
+[sensors] soilRaw=0 lightRaw=2724
+WiFi connected, IP 10.185.36.155, channel 11
+WiFi channel: 11 (set the same channel in node2 config)
+ESP-NOW receiver ready, MAC: A4:CB:8F:F1:10:9C
+Connected to CoreIOT
+[sensors] soilRaw=0 lightRaw=2711
+OTA state: UPDATED
+[sensors] soilRaw=0 lightRaw=2718
+Published: {"temperature":0,"humidity":0,"soil":0,"light":69.83642578,"pump":true,"fan":false,"fw_version":"1.0.2"}
+Humidity: 44.79%  Temperature: 28.09°C
+[sensors] soilRaw=0 lightRaw=2712
+[sensors] soilRaw=0 lightRaw=2719
+Published: {"temperature":28.09391022,"humidity":44.79150772,"soil":0,"light":69.864151,"pump":true,"fan":false,"fw_version":"1.0.2"}
+Humidity: 44.92%  Temperature: 28.07°C
+[sensors] soilRaw=0 lightRaw=2715
