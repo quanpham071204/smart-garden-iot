@@ -20,8 +20,8 @@
 // TODO: confirm on board (Grove D = white, Grove A = yellow)
 #define SOIL_PIN 1    // confirmed with pinscan 2026-11-23: GPIO1 jumps 0 -> ~2450 when the probe is dipped in water
 #define LIGHT_PIN 2   // confirmed with pinscan_stats 2026-11-23: GPIO2 = 3806 in light, 199 covered (second yellow port)
-#define PUMP_PIN 6    // TODO: confirm on board (relay, Grove D)
-#define FAN_PIN 7     // TODO: confirm on board (relay, Grove D)
+#define PUMP_PIN 10   // confirmed with pinscan 2026-12-05: USB switch module (pump) on white port D8-D7, runs on HIGH
+#define FAN_PIN 8     // confirmed with pinscan 2026-12-05: mini fan module on white port D6-D5, runs on HIGH
 #define RELAY_ACTIVE_HIGH 1  // set 0 if the relay module is active-low
 // Per-output polarity (kit: pump via USB switch module, fan via fan module, not both relays).
 // Default to RELAY_ACTIVE_HIGH; set 0 for an output that switches on a LOW level.

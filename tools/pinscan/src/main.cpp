@@ -10,6 +10,7 @@
 
 static const uint8_t PINS[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 21, 38, 39, 40, 41, 42, 47};
 static bool printing = true;
+static bool driven[64] = {false};  // chan da dat h/l: khong doc analog nua de khong bi tra ve INPUT
 
 void setup()
 {
@@ -25,7 +26,24 @@ void loop()
     {
         String cmd = Serial.readStringUntil('\n');
         cmd.trim();
-        if (cmd == "s")
+        if (cmd == "a")
+        {
+            // Quet tu dong: moi chan HIGH 3 s roi LOW. Bo 19/20 (USB), 11/12 (I2C), 1-4 (cam bien).
+            static const uint8_t OUT_PINS[] = {5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18, 21, 38, 39, 40, 41, 42, 47};
+            printing = false;
+            for (uint8_t p : OUT_PINS)
+            {
+                driven[p] = true;
+                pinMode(p, OUTPUT);
+                Serial.printf(">>> dang bat GPIO%d\n", p);
+                digitalWrite(p, HIGH);
+                delay(3000);
+                digitalWrite(p, LOW);
+                delay(700);
+            }
+            Serial.println("Quet xong.");
+        }
+        else if (cmd == "s")
         {
             printing = !printing;
             Serial.println(printing ? "print ON" : "print OFF");
@@ -33,6 +51,9 @@ void loop()
         else if (cmd.length() >= 2 && (cmd[0] == 'h' || cmd[0] == 'l'))
         {
             int pin = cmd.substring(1).toInt();
+            if (pin < 0 || pin >= 64)
+                continue;
+            driven[pin] = true;
             pinMode(pin, OUTPUT);
             digitalWrite(pin, cmd[0] == 'h' ? HIGH : LOW);
             Serial.printf("GPIO%d = %s\n", pin, cmd[0] == 'h' ? "HIGH" : "LOW");
@@ -42,6 +63,8 @@ void loop()
     {
         for (uint8_t p : PINS)
         {
+            if (driven[p])
+                continue;
             pinMode(p, INPUT);
             Serial.printf("%d:%d ", p, analogRead(p));
         }
