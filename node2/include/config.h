@@ -12,11 +12,11 @@
 
 // Destination MAC of node1. Default = broadcast (works without knowing the MAC).
 // Replace with node1's MAC (printed by node1 at boot) for reliable unicast.
-#define NODE1_MAC {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF}
+#define NODE1_MAC {0xA4, 0xCB, 0x8F, 0xF1, 0x10, 0x9C}  // node1 log 2026-12-05
 
 // WiFi channel of the router node1 is connected to (node1 prints it on Serial).
 // ESP-NOW only works if both nodes use the same channel.
-#define WIFI_CHANNEL 1  // TODO: set to the channel printed by node1
+#define WIFI_CHANNEL 11  // node1 log 2026-12-05 (changes if the hotspot picks another channel)
 
 #define SEND_PERIOD_MS 2000
 

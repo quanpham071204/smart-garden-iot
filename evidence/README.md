@@ -14,3 +14,11 @@ Chụp 19/11/2026 từ CoreIOT, thiết bị giả `tools/sim_device.py --demo` 
 Lưu ý bằng chứng: sơ đồ trên là v2; v3 cùng sơ đồ, chỉ thêm điều kiện lọc theo trạng thái `pump`/`fan` hiện tại. Ảnh `T11_T12_dashboard_pump_on_soil_rising.jpg` chụp khi thiết bị giả ở chế độ `auto` (tự bật bơm khi đất < 30), nên một mình ảnh đó không phân biệt được RuleChain với logic của thiết bị giả. Log `T12_rpc_log_manual_mode.txt` mới là bằng chứng RuleChain gửi lệnh. Ảnh Alarm (T13) sinh ở phía CoreIOT nên không bị ảnh hưởng.
 
 Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay ảnh.
+
+## Board thật (05/12/2026)
+
+| File | Mã | Nội dung |
+|---|---|---|
+| `T11_T13_board_serial_log_2026-12-05.txt` | T11, T12, T13 | Log Serial của node1 (YoloUNO) chạy thật, 394 bản tin telemetry: nhiệt độ 27,9 → 40,4 °C khi hơ DHT20; 64 lệnh `RPC setPump`, 21 lệnh `RPC setFan` nhận từ CoreIOT (gồm cả luật RuleChain và nút bấm, log không phân biệt nguồn); 1 lần kết nối lại MQTT. Log không ghi alarm, bằng chứng alarm là clip/ảnh trên CoreIOT |
+
+Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.

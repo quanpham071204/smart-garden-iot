@@ -1,0 +1,1860 @@
+PS D:\Hoc\261\IoT\Course_Project\smart-garden> D:\Hoc\261\IoT\.venv\Scripts\pio.exe device monitor -d node1
+--- Terminal on COM8 | 115200 8-N-1
+--- Available filters and text transformations: debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+Humidity: 46.70%  Temperature: 28.60°C
+Published: {"temperature":28.59954834,"humidity":46.69704437,"soil":0,"light":76.29608917,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2949
+[sensors] soilRaw=0 lightRaw=2949
+Humidity: 46.56%  Temperature: 28.55°C
+[sensors] soilRaw=0 lightRaw=2955
+Published: {"temperature":28.55491638,"humidity":46.56162262,"soil":0,"light":76.40699005,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2950
+[sensors] soilRaw=3 lightRaw=2956
+Humidity: 46.25%  Temperature: 28.52°C
+Published: {"temperature":28.52344513,"humidity":46.24795914,"soil":0,"light":76.40699005,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2953
+Humidity: 46.24%  Temperature: 28.49°C
+[sensors] soilRaw=0 lightRaw=2952
+Published: {"temperature":28.48911285,"humidity":46.23632431,"soil":0,"light":76.32381439,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2950
+[sensors] soilRaw=0 lightRaw=2950
+Humidity: 46.03%  Temperature: 28.44°C
+Published: {"temperature":28.43666077,"humidity":46.03157043,"soil":0,"light":76.26836395,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2954
+[sensors] soilRaw=0 lightRaw=2935
+Humidity: 46.17%  Temperature: 28.40°C
+Published: {"temperature":28.40194702,"humidity":46.16699219,"soil":0,"light":75.85250854,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2797
+[sensors] soilRaw=0 lightRaw=2688
+Humidity: 47.02%  Temperature: 28.36°C
+Published: {"temperature":28.36437225,"humidity":47.02339172,"soil":0,"light":72.69198608,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2822
+[sensors] soilRaw=0 lightRaw=2789
+[sensors] soilRaw=2244 lightRaw=2771
+Humidity: 46.45%  Temperature: 28.31°C
+Published: {"temperature":28.31459045,"humidity":46.45471573,"soil":91.59183502,"light":71.30579376,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=2401 lightRaw=2901
+[sensors] soilRaw=2439 lightRaw=2950
+Humidity: 46.29%  Temperature: 28.31°C
+Published: {"temperature":28.31363678,"humidity":46.28648758,"soil":100,"light":75.18713379,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2455 lightRaw=2911
+[sensors] soilRaw=2465 lightRaw=2909
+[sensors] soilRaw=2482 lightRaw=2919
+Published: {"temperature":28.31363678,"humidity":46.28648758,"soil":100,"light":75.40892792,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.36%  Temperature: 28.22°C
+[sensors] soilRaw=2493 lightRaw=2845
+[sensors] soilRaw=2302 lightRaw=2862
+Published: {"temperature":28.22284698,"humidity":46.36335373,"soil":0.122448981,"light":71.02855682,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.43%  Temperature: 28.19°C
+RPC setPump
+[sensors] soilRaw=4 lightRaw=2698
+[sensors] soilRaw=33 lightRaw=2852
+[sensors] soilRaw=2322 lightRaw=2863
+Published: {"temperature":28.19309235,"humidity":46.43278122,"soil":94.7755127,"light":73.85639191,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.64%  Temperature: 28.14°C
+RPC setPump
+[sensors] soilRaw=2343 lightRaw=2950
+[sensors] soilRaw=2364 lightRaw=2951
+Published: {"temperature":28.13873291,"humidity":46.63639069,"soil":96.81632996,"light":76.24064636,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.74%  Temperature: 28.10°C
+[sensors] soilRaw=2383 lightRaw=2948
+[sensors] soilRaw=2401 lightRaw=2945
+[sensors] soilRaw=2400 lightRaw=2872
+Published: {"temperature":28.10211182,"humidity":46.74320221,"soil":97.95918274,"light":74.10590363,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.64%  Temperature: 28.01°C
+[sensors] soilRaw=1 lightRaw=2786
+[sensors] soilRaw=186 lightRaw=2926
+Published: {"temperature":28.01494598,"humidity":46.64173126,"soil":21.95918274,"light":75.90795898,"pump":false,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+Humidity: 46.91%  Temperature: 27.98°C
+[sensors] soilRaw=0 lightRaw=2935
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2947
+Published: {"temperature":27.97985077,"humidity":46.90790176,"soil":0,"light":76.18519592,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.79%  Temperature: 27.94°C
+[sensors] soilRaw=0 lightRaw=2955
+[sensors] soilRaw=0 lightRaw=2956
+Published: {"temperature":27.94418335,"humidity":47.78862,"soil":0,"light":71.19490051,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 49.26%  Temperature: 27.92°C
+[sensors] soilRaw=0 lightRaw=2903
+[sensors] soilRaw=6 lightRaw=2901
+[sensors] soilRaw=2 lightRaw=2961
+Published: {"temperature":27.91805267,"humidity":49.25937653,"soil":0.081632651,"light":76.57332611,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.94%  Temperature: 27.90°C
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2962
+Published: {"temperature":27.89707184,"humidity":47.93920517,"soil":0,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.69%  Temperature: 27.93°C
+[sensors] soilRaw=0 lightRaw=2961
+[sensors] soilRaw=0 lightRaw=2959
+[sensors] soilRaw=0 lightRaw=2972
+Published: {"temperature":27.92854309,"humidity":47.68610001,"soil":0,"light":76.8782959,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.67%  Temperature: 28.11°C
+[sensors] soilRaw=0 lightRaw=2961
+[sensors] soilRaw=0 lightRaw=2962
+Published: {"temperature":28.11450958,"humidity":47.67093658,"soil":0,"light":76.68422699,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.39%  Temperature: 28.46°C
+[sensors] soilRaw=0 lightRaw=2968
+[sensors] soilRaw=0 lightRaw=2963
+[sensors] soilRaw=0 lightRaw=2966
+Published: {"temperature":28.45840454,"humidity":47.39398956,"soil":0,"light":76.71195221,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.67%  Temperature: 28.87°C
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2960
+Published: {"temperature":28.87458801,"humidity":46.66833878,"soil":0,"light":76.62877655,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.69%  Temperature: 29.28°C
+[sensors] soilRaw=0 lightRaw=2957
+[sensors] soilRaw=0 lightRaw=2967
+[sensors] soilRaw=0 lightRaw=2970
+Published: {"temperature":29.27780151,"humidity":45.69244385,"soil":0,"light":76.82284546,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.31%  Temperature: 29.52°C
+[sensors] soilRaw=0 lightRaw=2968
+[sensors] soilRaw=0 lightRaw=2965
+Published: {"temperature":29.52384949,"humidity":45.31402588,"soil":0,"light":76.71195221,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.92%  Temperature: 29.74°C
+[sensors] soilRaw=1 lightRaw=2967
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2966
+Published: {"temperature":29.73766327,"humidity":44.92139816,"soil":0,"light":76.71195221,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.66%  Temperature: 30.02°C
+[sensors] soilRaw=0 lightRaw=2964
+[sensors] soilRaw=3 lightRaw=2976
+Published: {"temperature":30.01937866,"humidity":44.65894699,"soil":0.081632651,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.39%  Temperature: 30.29°C
+[sensors] soilRaw=0 lightRaw=2967
+[sensors] soilRaw=0 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2962
+Published: {"temperature":30.29022217,"humidity":44.38676834,"soil":0,"light":76.60105133,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.98%  Temperature: 30.46°C
+[sensors] soilRaw=0 lightRaw=2967
+[sensors] soilRaw=0 lightRaw=2967
+Published: {"temperature":30.46340942,"humidity":43.98164749,"soil":0,"light":76.71195221,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.84%  Temperature: 30.54°C
+[sensors] soilRaw=0 lightRaw=2964
+[sensors] soilRaw=0 lightRaw=2968
+[sensors] soilRaw=0 lightRaw=2960
+Published: {"temperature":30.54256439,"humidity":43.84346008,"soil":0,"light":76.54560852,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.78%  Temperature: 30.60°C
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2963
+Published: {"temperature":30.59825897,"humidity":43.78423691,"soil":0,"light":76.5178833,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2955
+Humidity: 43.73%  Temperature: 30.66°C
+[sensors] soilRaw=0 lightRaw=2949
+[sensors] soilRaw=0 lightRaw=2945
+Published: {"temperature":30.65662384,"humidity":43.7253952,"soil":0,"light":76.12974548,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.37%  Temperature: 30.61°C
+[sensors] soilRaw=0 lightRaw=2950
+[sensors] soilRaw=0 lightRaw=2957
+Published: {"temperature":30.60684204,"humidity":43.36805344,"soil":0,"light":76.21292114,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2951
+Humidity: 43.49%  Temperature: 30.53°C
+[sensors] soilRaw=5 lightRaw=2951
+[sensors] soilRaw=0 lightRaw=2950
+Published: {"temperature":30.52501678,"humidity":43.48669052,"soil":0,"light":76.26836395,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.68%  Temperature: 30.42°C
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2958
+Published: {"temperature":30.41763306,"humidity":43.67733002,"soil":0.489795923,"light":76.29608917,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2944
+Humidity: 43.93%  Temperature: 30.29°C
+[sensors] soilRaw=11 lightRaw=2942
+[sensors] soilRaw=6 lightRaw=2969
+Published: {"temperature":30.28793335,"humidity":43.93177032,"soil":0.244897962,"light":76.79512024,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.86%  Temperature: 30.24°C
+[sensors] soilRaw=0 lightRaw=2968
+[sensors] soilRaw=0 lightRaw=2971
+Published: {"temperature":30.23853302,"humidity":43.86358261,"soil":0,"light":77.01691437,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 43.87%  Temperature: 30.19°C
+[sensors] soilRaw=0 lightRaw=2969
+[sensors] soilRaw=0 lightRaw=2972
+Published: {"temperature":30.18932343,"humidity":43.86768341,"soil":0,"light":76.8782959,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 43.99%  Temperature: 30.11°C
+[sensors] soilRaw=1 lightRaw=2963
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":30.11074066,"humidity":43.99137497,"soil":0,"light":76.85057068,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2970
+Humidity: 44.21%  Temperature: 30.06°C
+[sensors] soilRaw=0 lightRaw=2979
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":30.06362915,"humidity":44.20604706,"soil":0,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.20%  Temperature: 30.07°C
+[sensors] soilRaw=0 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2973
+Published: {"temperature":30.06839752,"humidity":44.19746399,"soil":0,"light":76.90601349,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2967
+Humidity: 44.06%  Temperature: 30.02°C
+[sensors] soilRaw=0 lightRaw=2965
+[sensors] soilRaw=0 lightRaw=2967
+Published: {"temperature":30.02223969,"humidity":44.0618515,"soil":0,"light":76.7396698,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.21%  Temperature: 29.93°C
+[sensors] soilRaw=0 lightRaw=2965
+[sensors] soilRaw=0 lightRaw=2970
+Published: {"temperature":29.93049622,"humidity":44.20566559,"soil":0,"light":76.62877655,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2975
+Humidity: 44.28%  Temperature: 29.84°C
+[sensors] soilRaw=0 lightRaw=2969
+[sensors] soilRaw=0 lightRaw=2969
+Published: {"temperature":29.83875275,"humidity":44.27833557,"soil":0,"light":76.79512024,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.49%  Temperature: 29.74°C
+[sensors] soilRaw=0 lightRaw=2919
+[sensors] soilRaw=0 lightRaw=2961
+Published: {"temperature":29.73594666,"humidity":44.48728561,"soil":0,"light":76.79512024,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2973
+Humidity: 44.36%  Temperature: 29.59°C
+[sensors] soilRaw=0 lightRaw=2973
+[sensors] soilRaw=0 lightRaw=2972
+Published: {"temperature":29.58927155,"humidity":44.3567276,"soil":0,"light":76.8782959,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.64%  Temperature: 29.44°C
+[sensors] soilRaw=0 lightRaw=2969
+[sensors] soilRaw=0 lightRaw=2979
+Published: {"temperature":29.44030762,"humidity":44.64015961,"soil":0,"light":76.68422699,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2986
+Humidity: 45.43%  Temperature: 29.31°C
+[sensors] soilRaw=0 lightRaw=2960
+[sensors] soilRaw=0 lightRaw=2942
+Published: {"temperature":29.31404114,"humidity":45.43018341,"soil":0,"light":76.04657745,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.47%  Temperature: 29.19°C
+[sensors] soilRaw=0 lightRaw=2692
+[sensors] soilRaw=0 lightRaw=2696
+Published: {"temperature":29.19254303,"humidity":45.46661377,"soil":0,"light":72.02661133,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2800
+Humidity: 46.37%  Temperature: 29.20°C
+[sensors] soilRaw=2177 lightRaw=2809
+[sensors] soilRaw=371 lightRaw=2764
+Published: {"temperature":29.19616699,"humidity":46.36726379,"soil":15.14285755,"light":71.11172485,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.71%  Temperature: 29.35°C
+[sensors] soilRaw=2260 lightRaw=2773
+[sensors] soilRaw=2274 lightRaw=2869
+Published: {"temperature":29.35409546,"humidity":46.71134949,"soil":93.18367004,"light":71.80482483,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2296 lightRaw=2765
+RPC setPump
+Humidity: 45.55%  Temperature: 29.50°C
+[sensors] soilRaw=2374 lightRaw=2766
+[sensors] soilRaw=2410 lightRaw=2670
+Published: {"temperature":29.50382233,"humidity":45.55110931,"soil":98.36734772,"light":68.5056839,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.02%  Temperature: 29.56°C
+[sensors] soilRaw=2423 lightRaw=2911
+[sensors] soilRaw=2437 lightRaw=2932
+Published: {"temperature":29.56237793,"humidity":45.01924515,"soil":100,"light":75.7416153,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2448 lightRaw=2932
+Humidity: 45.09%  Temperature: 29.58°C
+[sensors] soilRaw=2454 lightRaw=2932
+[sensors] soilRaw=2459 lightRaw=2953
+Published: {"temperature":29.5791626,"humidity":45.0884819,"soil":100,"light":76.35153961,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2458 lightRaw=2952
+Humidity: 45.03%  Temperature: 29.63°C
+[sensors] soilRaw=2468 lightRaw=2975
+Published: {"temperature":29.63180542,"humidity":45.03097534,"soil":100,"light":77.1000824,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2453 lightRaw=2977
+Humidity: 44.86%  Temperature: 29.66°C
+[sensors] soilRaw=2476 lightRaw=2979
+[sensors] soilRaw=2410 lightRaw=2976
+Published: {"temperature":29.65583801,"humidity":44.86083984,"soil":98.36734772,"light":76.98918915,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2397 lightRaw=2981
+Humidity: 44.84%  Temperature: 29.65°C
+[sensors] soilRaw=2386 lightRaw=2947
+Published: {"temperature":29.65450287,"humidity":44.84052658,"soil":97.26530457,"light":74.52176666,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2381 lightRaw=2872
+Humidity: 45.34%  Temperature: 29.63°C
+[sensors] soilRaw=118 lightRaw=2859
+[sensors] soilRaw=187 lightRaw=2955
+Published: {"temperature":29.62760925,"humidity":45.33920288,"soil":7.632653236,"light":76.40699005,"pump":false,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=61 lightRaw=2961
+Humidity: 45.65%  Temperature: 29.69°C
+[sensors] soilRaw=22 lightRaw=2964
+Published: {"temperature":29.6869278,"humidity":45.64905167,"soil":33.67346954,"light":76.60105133,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=619 lightRaw=2962
+Humidity: 45.42%  Temperature: 29.71°C
+[sensors] soilRaw=1 lightRaw=2965
+[sensors] soilRaw=0 lightRaw=2979
+Published: {"temperature":29.71343994,"humidity":45.41950226,"soil":0,"light":77.07235718,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2832
+Humidity: 45.54%  Temperature: 29.70°C
+[sensors] soilRaw=0 lightRaw=2744
+Published: {"temperature":29.70027924,"humidity":45.54195404,"soil":0,"light":70.2245636,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2938
+Humidity: 45.16%  Temperature: 29.66°C
+[sensors] soilRaw=0 lightRaw=2982
+[sensors] soilRaw=0 lightRaw=2991
+Published: {"temperature":29.66041565,"humidity":45.1631546,"soil":0,"light":77.40504456,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2984
+Humidity: 45.23%  Temperature: 29.61°C
+[sensors] soilRaw=0 lightRaw=2981
+Published: {"temperature":29.60987091,"humidity":45.23057938,"soil":1.224489808,"light":77.15553284,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=14 lightRaw=2975
+Humidity: 45.13%  Temperature: 29.54°C
+[sensors] soilRaw=0 lightRaw=2983
+[sensors] soilRaw=41 lightRaw=2981
+Published: {"temperature":29.54216003,"humidity":45.12815475,"soil":1.673469424,"light":77.12780762,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2979
+Humidity: 45.29%  Temperature: 29.51°C
+[sensors] soilRaw=6 lightRaw=2981
+Published: {"temperature":29.50515747,"humidity":45.28598785,"soil":1.265306115,"light":77.18325806,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2981
+Humidity: 45.95%  Temperature: 29.66°C
+[sensors] soilRaw=0 lightRaw=2982
+[sensors] soilRaw=4 lightRaw=2983
+Published: {"temperature":29.65736389,"humidity":45.94774246,"soil":0.163265303,"light":77.18325806,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2990
+Humidity: 45.50%  Temperature: 29.94°C
+[sensors] soilRaw=0 lightRaw=2985
+Published: {"temperature":29.94155884,"humidity":45.49636841,"soil":0,"light":75.65843964,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2923
+Humidity: 44.82%  Temperature: 30.31°C
+[sensors] soilRaw=0 lightRaw=2924
+[sensors] soilRaw=0 lightRaw=2981
+Published: {"temperature":30.31349182,"humidity":44.82440948,"soil":0,"light":77.12780762,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2964
+Humidity: 44.18%  Temperature: 30.59°C
+[sensors] soilRaw=0 lightRaw=2955
+Published: {"temperature":30.58681488,"humidity":44.17963028,"soil":0,"light":76.37926483,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2953
+Humidity: 43.88%  Temperature: 30.81°C
+[sensors] soilRaw=20 lightRaw=2958
+[sensors] soilRaw=0 lightRaw=2981
+Published: {"temperature":30.81016541,"humidity":43.87578964,"soil":0,"light":77.12780762,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2983
+Humidity: 43.67%  Temperature: 31.07°C
+[sensors] soilRaw=17 lightRaw=2987
+Published: {"temperature":31.07471466,"humidity":43.66531372,"soil":0,"light":77.43276978,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2978
+Humidity: 43.42%  Temperature: 31.31°C
+[sensors] soilRaw=0 lightRaw=2996
+[sensors] soilRaw=1 lightRaw=2987
+Published: {"temperature":31.31389618,"humidity":43.42346191,"soil":0.040816326,"light":77.29415131,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2984
+Humidity: 42.65%  Temperature: 31.54°C
+[sensors] soilRaw=1 lightRaw=2990
+Published: {"temperature":31.5404892,"humidity":42.65079498,"soil":0,"light":77.23870087,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2988
+Humidity: 42.64%  Temperature: 31.69°C
+[sensors] soilRaw=0 lightRaw=2979
+[sensors] soilRaw=0 lightRaw=2986
+Published: {"temperature":31.68792725,"humidity":42.64030457,"soil":0,"light":77.26642609,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2988
+Humidity: 42.50%  Temperature: 31.78°C
+[sensors] soilRaw=0 lightRaw=2986
+Published: {"temperature":31.78157806,"humidity":42.50364304,"soil":0,"light":77.15553284,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2990
+Humidity: 42.67%  Temperature: 31.90°C
+[sensors] soilRaw=0 lightRaw=2988
+[sensors] soilRaw=0 lightRaw=2989
+Published: {"temperature":31.90078735,"humidity":42.66500473,"soil":0,"light":77.34960175,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2981
+Humidity: 42.42%  Temperature: 32.02°C
+RPC getFan
+RPC getPump
+[sensors] soilRaw=0 lightRaw=2983
+Published: {"temperature":32.02495575,"humidity":42.41580963,"soil":0,"light":77.71000671,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2981
+Humidity: 41.94%  Temperature: 32.13°C
+[sensors] soilRaw=0 lightRaw=2985
+[sensors] soilRaw=0 lightRaw=2988
+Published: {"temperature":32.1308136,"humidity":41.93897247,"soil":0,"light":77.32187653,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=11 lightRaw=2987
+Humidity: 41.77%  Temperature: 32.20°C
+[sensors] soilRaw=0 lightRaw=2984
+Published: {"temperature":32.20252991,"humidity":41.76959991,"soil":0,"light":77.40504456,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2984
+[sensors] soilRaw=0 lightRaw=2996
+Humidity: 41.86%  Temperature: 32.29°C
+[sensors] soilRaw=0 lightRaw=2989
+Published: {"temperature":32.29446411,"humidity":41.85657501,"soil":0,"light":77.34960175,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+Humidity: 41.61%  Temperature: 32.41°C
+[sensors] soilRaw=0 lightRaw=2983
+Published: {"temperature":32.4054718,"humidity":41.6097641,"soil":0,"light":77.37731934,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+[sensors] soilRaw=0 lightRaw=3003
+Humidity: 41.11%  Temperature: 32.47°C
+[sensors] soilRaw=0 lightRaw=2992
+Published: {"temperature":32.47356415,"humidity":41.10946655,"soil":0,"light":77.43276978,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+Humidity: 41.20%  Temperature: 32.46°C
+[sensors] soilRaw=0 lightRaw=2992
+Published: {"temperature":32.46383667,"humidity":41.20149612,"soil":0,"light":76.93373871,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2937
+[sensors] soilRaw=5 lightRaw=2961
+Humidity: 41.29%  Temperature: 32.51°C
+[sensors] soilRaw=0 lightRaw=2940
+Published: {"temperature":32.50675201,"humidity":41.29447937,"soil":0,"light":75.99112701,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2940
+Humidity: 41.32%  Temperature: 32.59°C
+[sensors] soilRaw=0 lightRaw=2946
+Published: {"temperature":32.58628845,"humidity":41.32032394,"soil":0,"light":76.12974548,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2940
+[sensors] soilRaw=0 lightRaw=2951
+Humidity: 41.56%  Temperature: 32.64°C
+[sensors] soilRaw=0 lightRaw=2943
+Published: {"temperature":32.63587952,"humidity":41.56427383,"soil":0,"light":76.07430267,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2996
+Humidity: 41.05%  Temperature: 32.66°C
+[sensors] soilRaw=0 lightRaw=2991
+Published: {"temperature":32.66029358,"humidity":41.04766846,"soil":0,"light":77.15553284,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2992
+[sensors] soilRaw=0 lightRaw=2976
+Humidity: 41.49%  Temperature: 32.59°C
+[sensors] soilRaw=0 lightRaw=2974
+Published: {"temperature":32.59220123,"humidity":41.49084091,"soil":0,"light":77.34960175,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2978
+Humidity: 42.12%  Temperature: 32.46°C
+[sensors] soilRaw=0 lightRaw=2995
+Published: {"temperature":32.46078491,"humidity":42.11874008,"soil":0,"light":77.51593781,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+[sensors] soilRaw=0 lightRaw=2672
+Humidity: 41.95%  Temperature: 32.36°C
+Published: {"temperature":32.35931396,"humidity":41.94850922,"soil":0,"light":65.40061188,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2671
+[sensors] soilRaw=0 lightRaw=2971
+Humidity: 41.34%  Temperature: 32.27°C
+[sensors] soilRaw=0 lightRaw=2984
+Published: {"temperature":32.2725296,"humidity":41.34292603,"soil":0,"light":77.21097565,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2972
+[sensors] soilRaw=0 lightRaw=2983
+Humidity: 41.53%  Temperature: 32.21°C
+Published: {"temperature":32.20767975,"humidity":41.52994156,"soil":0,"light":77.01691437,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+[sensors] soilRaw=0 lightRaw=2989
+Humidity: 41.79%  Temperature: 32.22°C
+[sensors] soilRaw=0 lightRaw=2997
+Published: {"temperature":32.22084045,"humidity":41.78504944,"soil":0,"light":77.57138824,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2986
+[sensors] soilRaw=0 lightRaw=2984
+Humidity: 41.62%  Temperature: 32.32°C
+Published: {"temperature":32.32288361,"humidity":41.62378311,"soil":0,"light":77.40504456,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2987
+[sensors] soilRaw=0 lightRaw=2985
+Humidity: 41.30%  Temperature: 32.45°C
+[sensors] soilRaw=0 lightRaw=2989
+Published: {"temperature":32.45124817,"humidity":41.29743576,"soil":0,"light":77.34960175,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2970
+[sensors] soilRaw=1 lightRaw=2979
+Humidity: 41.20%  Temperature: 32.55°C
+Published: {"temperature":32.55195618,"humidity":41.20483398,"soil":0,"light":77.18325806,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2984
+[sensors] soilRaw=1 lightRaw=2991
+Humidity: 41.14%  Temperature: 32.61°C
+[sensors] soilRaw=0 lightRaw=2995
+Published: {"temperature":32.61051178,"humidity":41.13636017,"soil":0,"light":77.51593781,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2985
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 40.96%  Temperature: 32.60°C
+Published: {"temperature":32.60498047,"humidity":40.96155167,"soil":0,"light":76.49015808,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=4 lightRaw=2967
+[sensors] soilRaw=0 lightRaw=2962
+Humidity: 40.94%  Temperature: 32.52°C
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":32.52353668,"humidity":40.94009399,"soil":0,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2964
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 41.07%  Temperature: 32.35°C
+Published: {"temperature":32.35473633,"humidity":41.07065201,"soil":0.122448981,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2963
+Humidity: 41.19%  Temperature: 32.16°C
+[sensors] soilRaw=0 lightRaw=2969
+Published: {"temperature":32.15827942,"humidity":41.19243622,"soil":0,"light":76.79512024,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2945
+Humidity: 41.48%  Temperature: 31.95°C
+Published: {"temperature":31.95171356,"humidity":41.47987366,"soil":0,"light":76.35153961,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2940
+[sensors] soilRaw=0 lightRaw=2847
+Humidity: 42.05%  Temperature: 31.77°C
+[sensors] soilRaw=0 lightRaw=2879
+Published: {"temperature":31.77375793,"humidity":42.04845428,"soil":0,"light":74.29997253,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2890
+[sensors] soilRaw=0 lightRaw=2959
+Humidity: 42.32%  Temperature: 31.62°C
+Published: {"temperature":31.62345886,"humidity":42.31863022,"soil":0,"light":76.68422699,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=5 lightRaw=2860
+[sensors] soilRaw=2 lightRaw=2946
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 42.11%  Temperature: 31.75°C
+Published: {"temperature":31.74667358,"humidity":42.10948944,"soil":0,"light":76.68422699,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2961
+[sensors] soilRaw=0 lightRaw=2970
+Humidity: 41.91%  Temperature: 32.04°C
+Published: {"temperature":32.04193115,"humidity":41.91350937,"soil":0,"light":76.65650177,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2936
+[sensors] soilRaw=0 lightRaw=2936
+Humidity: 41.46%  Temperature: 32.46°C
+Published: {"temperature":32.45582581,"humidity":41.46156311,"soil":0,"light":75.88023376,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=717
+[sensors] soilRaw=0 lightRaw=278
+Humidity: 41.11%  Temperature: 32.91°C
+Published: {"temperature":32.90538788,"humidity":41.10527039,"soil":0,"light":2.023842573,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=241
+[sensors] soilRaw=6 lightRaw=250
+[sensors] soilRaw=0 lightRaw=286
+Humidity: 40.55%  Temperature: 33.43°C
+Published: {"temperature":33.42723846,"humidity":40.55147171,"soil":0,"light":2.411976814,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=0 lightRaw=2972
+[sensors] soilRaw=0 lightRaw=2970
+Humidity: 39.92%  Temperature: 34.00°C
+Published: {"temperature":33.99982452,"humidity":39.91794586,"soil":0,"light":76.76739502,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2971
+[sensors] soilRaw=0 lightRaw=2954
+[sensors] soilRaw=0 lightRaw=2950
+Humidity: 39.62%  Temperature: 34.53°C
+Published: {"temperature":34.52835083,"humidity":39.62154388,"soil":0,"light":76.26836395,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2949
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2660
+Humidity: 39.02%  Temperature: 34.85°C
+Published: {"temperature":34.85164642,"humidity":39.01510239,"soil":0,"light":76.46243286,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2960
+RPC setPump
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2722
+[sensors] soilRaw=0 lightRaw=2944
+Humidity: 38.83%  Temperature: 35.13°C
+RPC setPump
+Published: {"temperature":35.13355255,"humidity":38.83075714,"soil":0,"light":76.10202026,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2942
+[sensors] soilRaw=0 lightRaw=2944
+Humidity: 38.16%  Temperature: 35.30°C
+Published: {"temperature":35.30387878,"humidity":38.15898895,"soil":0,"light":76.18519592,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2940
+[sensors] soilRaw=0 lightRaw=2943
+[sensors] soilRaw=2 lightRaw=2958
+RPC setPump
+Humidity: 38.03%  Temperature: 35.50°C
+Published: {"temperature":35.50109863,"humidity":38.02843094,"soil":0.081632651,"light":76.49015808,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2953
+[sensors] soilRaw=0 lightRaw=2945
+Humidity: 37.91%  Temperature: 35.71°C
+Published: {"temperature":35.70518494,"humidity":37.91303635,"soil":0,"light":76.1574707,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2941
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2963
+[sensors] soilRaw=0 lightRaw=2960
+Humidity: 37.64%  Temperature: 35.95°C
+Published: {"temperature":35.95485687,"humidity":37.64152527,"soil":0,"light":76.54560852,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2956
+[sensors] soilRaw=0 lightRaw=2945
+Humidity: 37.38%  Temperature: 36.23°C
+Published: {"temperature":36.23256683,"humidity":37.38231659,"soil":0,"light":76.1574707,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2945
+[sensors] soilRaw=0 lightRaw=2948
+RPC setFan
+[sensors] soilRaw=0 lightRaw=2944
+Humidity: 37.06%  Temperature: 36.52°C
+Published: {"temperature":36.52133942,"humidity":37.05825806,"soil":0,"light":76.10202026,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2935
+RPC setFan
+[sensors] soilRaw=0 lightRaw=2948
+Humidity: 36.88%  Temperature: 36.79°C
+Published: {"temperature":36.78588867,"humidity":36.87982559,"soil":0,"light":76.32381439,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2948
+RPC setFan
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2941
+Humidity: 36.93%  Temperature: 36.99°C
+Published: {"temperature":36.98654175,"humidity":36.9304657,"soil":0,"light":76.01885223,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2963
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 36.58%  Temperature: 37.14°C
+Published: {"temperature":37.14313507,"humidity":36.58380508,"soil":0,"light":77.12780762,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2963
+[sensors] soilRaw=0 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2964
+Humidity: 36.24%  Temperature: 37.24°C
+Published: {"temperature":37.23602295,"humidity":36.23666763,"soil":0,"light":76.65650177,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2959
+[sensors] soilRaw=4 lightRaw=2975
+Humidity: 36.03%  Temperature: 37.17°C
+Published: {"temperature":37.16831207,"humidity":36.02895737,"soil":0,"light":76.71195221,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2983
+[sensors] soilRaw=0 lightRaw=2962
+[sensors] soilRaw=0 lightRaw=2963
+Humidity: 36.05%  Temperature: 37.20°C
+Published: {"temperature":37.20340729,"humidity":36.05365753,"soil":0,"light":76.62877655,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2960
+[sensors] soilRaw=0 lightRaw=2962
+Humidity: 36.80%  Temperature: 37.26°C
+Published: {"temperature":37.26100922,"humidity":36.79647446,"soil":0,"light":76.76739502,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2973
+[sensors] soilRaw=0 lightRaw=2967
+Published: {"temperature":37.26100922,"humidity":36.79647446,"soil":0,"light":76.7396698,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 36.16%  Temperature: 37.36°C
+[sensors] soilRaw=0 lightRaw=2965
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":37.3588562,"humidity":36.16027832,"soil":0,"light":76.62877655,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2975
+Humidity: 35.89%  Temperature: 37.51°C
+[sensors] soilRaw=0 lightRaw=2969
+[sensors] soilRaw=0 lightRaw=2960
+Published: {"temperature":37.51354218,"humidity":35.891819,"soil":0,"light":76.54560852,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.84%  Temperature: 37.66°C
+[sensors] soilRaw=0 lightRaw=2964
+[sensors] soilRaw=0 lightRaw=2967
+Published: {"temperature":37.65926361,"humidity":35.841465,"soil":0,"light":76.65650177,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 35.74%  Temperature: 37.74°C
+[sensors] soilRaw=0 lightRaw=2964
+[sensors] soilRaw=0 lightRaw=2966
+Published: {"temperature":37.74318695,"humidity":35.73875427,"soil":0,"light":76.71195221,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.55%  Temperature: 37.66°C
+[sensors] soilRaw=0 lightRaw=2966
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":37.6625061,"humidity":35.55326462,"soil":0,"light":76.68422699,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2965
+Humidity: 35.75%  Temperature: 37.55°C
+Connected to CoreIOT
+[sensors] soilRaw=0 lightRaw=2959
+[sensors] soilRaw=0 lightRaw=2968
+Published: {"temperature":37.55245209,"humidity":35.74676514,"soil":0,"light":76.76739502,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.67%  Temperature: 37.53°C
+[sensors] soilRaw=0 lightRaw=2972
+[sensors] soilRaw=0 lightRaw=2964
+Published: {"temperature":37.52861023,"humidity":35.67028046,"soil":0,"light":76.32381439,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2934
+Humidity: 35.72%  Temperature: 37.55°C
+[sensors] soilRaw=0 lightRaw=2860
+[sensors] soilRaw=0 lightRaw=2523
+Published: {"temperature":37.5541687,"humidity":35.71586609,"soil":0,"light":64.43027496,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.90%  Temperature: 37.57°C
+[sensors] soilRaw=0 lightRaw=2609
+[sensors] soilRaw=2 lightRaw=2813
+Published: {"temperature":37.56961823,"humidity":35.89582443,"soil":1.877551079,"light":72.24840546,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2665
+Humidity: 35.85%  Temperature: 37.64°C
+[sensors] soilRaw=0 lightRaw=2586
+[sensors] soilRaw=0 lightRaw=2584
+Published: {"temperature":37.64133453,"humidity":35.84566116,"soil":0,"light":66.12142944,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.58%  Temperature: 37.75°C
+[sensors] soilRaw=0 lightRaw=2945
+[sensors] soilRaw=0 lightRaw=2938
+Published: {"temperature":37.74681091,"humidity":35.57567596,"soil":0,"light":76.12974548,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2942
+Humidity: 35.94%  Temperature: 37.84°C
+[sensors] soilRaw=0 lightRaw=2946
+[sensors] soilRaw=0 lightRaw=2943
+Published: {"temperature":37.84103394,"humidity":35.94350815,"soil":0,"light":76.07430267,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.63%  Temperature: 37.97°C
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2945
+RPC setPump
+Published: {"temperature":37.97359467,"humidity":35.62803268,"soil":0,"light":75.99112701,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2935
+Humidity: 35.31%  Temperature: 38.10°C
+[sensors] soilRaw=0 lightRaw=2928
+[sensors] soilRaw=0 lightRaw=2941
+RPC setPump
+Published: {"temperature":38.10405731,"humidity":35.30788422,"soil":0,"light":76.01885223,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+Humidity: 35.27%  Temperature: 38.21°C
+[sensors] soilRaw=0 lightRaw=2947
+[sensors] soilRaw=0 lightRaw=2940
+Published: {"temperature":38.21430206,"humidity":35.27126312,"soil":0,"light":75.99112701,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2958
+Humidity: 35.15%  Temperature: 38.26°C
+[sensors] soilRaw=0 lightRaw=2941
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2942
+Published: {"temperature":38.25531006,"humidity":35.14642715,"soil":0,"light":76.04657745,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.06%  Temperature: 38.17°C
+[sensors] soilRaw=0 lightRaw=2939
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2954
+Published: {"temperature":38.16814423,"humidity":35.06317139,"soil":0.040816326,"light":76.26836395,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2941
+RPC setPump
+Humidity: 35.08%  Temperature: 38.10°C
+[sensors] soilRaw=1 lightRaw=2910
+[sensors] soilRaw=0 lightRaw=2889
+Published: {"temperature":38.09585571,"humidity":35.07556915,"soil":0,"light":74.57720947,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.09%  Temperature: 38.03°C
+[sensors] soilRaw=0 lightRaw=2894
+[sensors] soilRaw=0 lightRaw=2887
+Published: {"temperature":38.0279541,"humidity":35.09159088,"soil":0,"light":74.52176666,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2899
+Humidity: 35.33%  Temperature: 37.90°C
+[sensors] soilRaw=0 lightRaw=2623
+[sensors] soilRaw=0 lightRaw=2872
+Published: {"temperature":37.89710999,"humidity":35.33334732,"soil":0,"light":74.10590363,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 36.09%  Temperature: 37.73°C
+[sensors] soilRaw=0 lightRaw=2664
+[sensors] soilRaw=0 lightRaw=2639
+Published: {"temperature":37.73422241,"humidity":36.09304428,"soil":0,"light":66.95314789,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2618
+Humidity: 35.49%  Temperature: 37.64°C
+[sensors] soilRaw=0 lightRaw=2580
+[sensors] soilRaw=0 lightRaw=2580
+Published: {"temperature":37.64190674,"humidity":35.48736572,"soil":0,"light":66.01053619,"pump":true,"fan":true,"fw_version":"1.0.0"}
+Humidity: 35.66%  Temperature: 37.69°C
+[sensors] soilRaw=0 lightRaw=2655
+[sensors] soilRaw=0 lightRaw=2897
+Published: {"temperature":37.6865387,"humidity":35.66026688,"soil":0,"light":70.19683838,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2784
+Humidity: 35.46%  Temperature: 37.70°C
+[sensors] soilRaw=0 lightRaw=2825
+[sensors] soilRaw=2252 lightRaw=2838
+Published: {"temperature":37.70084381,"humidity":35.4634285,"soil":91.91836548,"light":73.16329193,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+Humidity: 36.80%  Temperature: 37.76°C
+[sensors] soilRaw=2082 lightRaw=2865
+[sensors] soilRaw=1416 lightRaw=2865
+Published: {"temperature":37.75882721,"humidity":36.7972374,"soil":1.877551079,"light":73.91183472,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2860
+RPC setPump
+Humidity: 36.19%  Temperature: 37.69°C
+[sensors] soilRaw=1552 lightRaw=2846
+[sensors] soilRaw=1918 lightRaw=2851
+Published: {"temperature":37.69035339,"humidity":36.18535995,"soil":78.2857132,"light":73.52370453,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1817 lightRaw=2930
+Humidity: 35.86%  Temperature: 37.56°C
+[sensors] soilRaw=1486 lightRaw=2937
+Published: {"temperature":37.5617981,"humidity":35.86244583,"soil":46.57143021,"light":75.76934052,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=146 lightRaw=2939
+Humidity: 35.73%  Temperature: 37.36°C
+[sensors] soilRaw=240 lightRaw=2934
+[sensors] soilRaw=210 lightRaw=2935
+Published: {"temperature":37.35694885,"humidity":35.72759628,"soil":8.571428299,"light":75.85250854,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=237 lightRaw=2916
+Humidity: 35.95%  Temperature: 37.24°C
+RPC setPump
+[sensors] soilRaw=214 lightRaw=2930
+Published: {"temperature":37.24040985,"humidity":35.94970703,"soil":63.1428566,"light":75.51982117,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1838 lightRaw=2920
+RPC setPump
+Humidity: 36.29%  Temperature: 37.06°C
+[sensors] soilRaw=1531 lightRaw=2934
+[sensors] soilRaw=1028 lightRaw=2926
+Published: {"temperature":37.06455231,"humidity":36.29150391,"soil":41.95918274,"light":75.60299683,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=224 lightRaw=2953
+Humidity: 36.20%  Temperature: 36.83°C
+[sensors] soilRaw=239 lightRaw=2958
+Published: {"temperature":36.83338165,"humidity":36.20147705,"soil":8.448979378,"light":76.35153961,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=225 lightRaw=2945
+RPC setPump
+Humidity: 36.43%  Temperature: 36.60°C
+[sensors] soilRaw=241 lightRaw=2916
+[sensors] soilRaw=1528 lightRaw=2938
+Published: {"temperature":36.60316467,"humidity":36.43484116,"soil":62.36734772,"light":75.9356842,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1747 lightRaw=2953
+Humidity: 36.51%  Temperature: 36.52°C
+[sensors] soilRaw=1497 lightRaw=2947
+Published: {"temperature":36.52191162,"humidity":36.50693893,"soil":47.34693909,"light":75.85250854,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=223 lightRaw=2928
+Humidity: 36.67%  Temperature: 36.41°C
+[sensors] soilRaw=225 lightRaw=2931
+[sensors] soilRaw=238 lightRaw=2932
+Published: {"temperature":36.4112854,"humidity":36.6686821,"soil":9.714285851,"light":75.76934052,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=247 lightRaw=2923
+Humidity: 36.81%  Temperature: 36.23°C
+[sensors] soilRaw=218 lightRaw=2924
+Published: {"temperature":36.22894287,"humidity":36.81364059,"soil":61.75510025,"light":75.49209595,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1700 lightRaw=2923
+RPC setPump
+Humidity: 36.91%  Temperature: 36.02°C
+[sensors] soilRaw=1539 lightRaw=2936
+[sensors] soilRaw=1113 lightRaw=2943
+Published: {"temperature":36.01551056,"humidity":36.91225052,"soil":45.42856979,"light":76.07430267,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=228 lightRaw=2950
+Humidity: 37.11%  Temperature: 35.91°C
+[sensors] soilRaw=216 lightRaw=2945
+Published: {"temperature":35.91003418,"humidity":37.10927963,"soil":11.55102062,"light":76.01885223,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=246 lightRaw=2960
+RPC setPump
+Humidity: 37.18%  Temperature: 35.84°C
+[sensors] soilRaw=240 lightRaw=2944
+[sensors] soilRaw=1595 lightRaw=2932
+Published: {"temperature":35.84041595,"humidity":37.17622757,"soil":65.10204315,"light":75.76934052,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1743 lightRaw=2951
+Humidity: 37.36%  Temperature: 35.78°C
+[sensors] soilRaw=1484 lightRaw=2958
+Published: {"temperature":35.78033447,"humidity":37.36476898,"soil":43.7142868,"light":76.07430267,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=220 lightRaw=2943
+Humidity: 37.40%  Temperature: 35.63°C
+[sensors] soilRaw=282 lightRaw=2948
+[sensors] soilRaw=250 lightRaw=2928
+Published: {"temperature":35.62984467,"humidity":37.40444183,"soil":10.20408154,"light":75.65843964,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=248 lightRaw=2921
+Humidity: 37.44%  Temperature: 35.47°C
+[sensors] soilRaw=245 lightRaw=2921
+Published: {"temperature":35.47058105,"humidity":37.44049072,"soil":64.69387817,"light":75.35347748,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1733 lightRaw=2911
+RPC setPump
+Humidity: 37.65%  Temperature: 35.35°C
+[sensors] soilRaw=1595 lightRaw=2928
+[sensors] soilRaw=961 lightRaw=2933
+Published: {"temperature":35.35003662,"humidity":37.64657974,"soil":39.22449112,"light":75.79705811,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=245 lightRaw=2918
+Humidity: 37.78%  Temperature: 35.40°C
+[sensors] soilRaw=228 lightRaw=1108
+Published: {"temperature":35.40019989,"humidity":37.77532578,"soil":10.65306091,"light":0,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=256 lightRaw=79
+RPC setPump
+Humidity: 37.82%  Temperature: 35.39°C
+[sensors] soilRaw=257 lightRaw=2936
+[sensors] soilRaw=1600 lightRaw=2925
+Published: {"temperature":35.39352417,"humidity":37.82234192,"soil":65.30612183,"light":75.57527161,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1755 lightRaw=2950
+Humidity: 37.68%  Temperature: 35.30°C
+[sensors] soilRaw=1524 lightRaw=2886
+Published: {"temperature":35.29529572,"humidity":37.68062592,"soil":50.36734772,"light":73.16329193,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=220 lightRaw=2832
+Humidity: 37.72%  Temperature: 35.11°C
+[sensors] soilRaw=209 lightRaw=2816
+[sensors] soilRaw=223 lightRaw=2799
+Published: {"temperature":35.11486053,"humidity":37.71877289,"soil":9.102041245,"light":72.08206177,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=243 lightRaw=2804
+Humidity: 37.98%  Temperature: 34.95°C
+[sensors] soilRaw=233 lightRaw=2805
+Published: {"temperature":34.94625092,"humidity":37.98294067,"soil":68.97959137,"light":72.33158112,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1776 lightRaw=2798
+RPC setPump
+Humidity: 38.26%  Temperature: 34.89°C
+[sensors] soilRaw=1594 lightRaw=2679
+[sensors] soilRaw=1234 lightRaw=2810
+Published: {"temperature":34.89189148,"humidity":38.25874329,"soil":50.36734772,"light":72.38702393,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=268 lightRaw=2808
+Humidity: 37.95%  Temperature: 35.06°C
+[sensors] soilRaw=250 lightRaw=2637
+Published: {"temperature":35.06317139,"humidity":37.94908524,"soil":9.795918465,"light":63.45993805,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=308 lightRaw=2501
+RPC setPump
+Humidity: 37.71%  Temperature: 35.37°C
+[sensors] soilRaw=277 lightRaw=2591
+[sensors] soilRaw=291 lightRaw=2628
+Published: {"temperature":35.36643982,"humidity":37.71448135,"soil":11.87755108,"light":67.34127808,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1796 lightRaw=2683
+Humidity: 37.64%  Temperature: 35.70°C
+[sensors] soilRaw=1862 lightRaw=2716
+Published: {"temperature":35.69717407,"humidity":37.63713837,"soil":76.57142639,"light":69.36511993,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1759 lightRaw=2703
+RPC setPump
+[sensors] soilRaw=1624 lightRaw=2713
+Humidity: 37.29%  Temperature: 35.90°C
+[sensors] soilRaw=809 lightRaw=2692
+Published: {"temperature":35.90488434,"humidity":37.29047775,"soil":33.02040863,"light":69.11560822,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=303 lightRaw=2950
+Humidity: 37.25%  Temperature: 36.00°C
+[sensors] soilRaw=312 lightRaw=2954
+Published: {"temperature":35.99758148,"humidity":37.24517822,"soil":13.14285755,"light":76.37926483,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=319 lightRaw=2956
+RPC setPump
+[sensors] soilRaw=342 lightRaw=2918
+Humidity: 37.14%  Temperature: 36.10°C
+RPC setFan
+[sensors] soilRaw=1586 lightRaw=2848
+Published: {"temperature":36.10496521,"humidity":37.14284897,"soil":64.73469543,"light":73.44052887,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1741 lightRaw=2940
+Humidity: 37.00%  Temperature: 36.08°C
+[sensors] soilRaw=1424 lightRaw=2944
+Published: {"temperature":36.08093262,"humidity":37.0010376,"soil":20.36734772,"light":75.54754639,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=277 lightRaw=2908
+RPC setPump
+[sensors] soilRaw=1542 lightRaw=2855
+Humidity: 37.02%  Temperature: 35.96°C
+[sensors] soilRaw=1845 lightRaw=2920
+RPC setFan
+Published: {"temperature":35.95981598,"humidity":37.02220917,"soil":75.30612183,"light":75.43665314,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setFan
+RPC setPump
+[sensors] soilRaw=1821 lightRaw=2923
+Humidity: 37.28%  Temperature: 35.77°C
+[sensors] soilRaw=1335 lightRaw=2927
+Published: {"temperature":35.77384949,"humidity":37.28189468,"soil":14.81632614,"light":75.32575226,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=352 lightRaw=2914
+RPC setPump
+[sensors] soilRaw=1559 lightRaw=2909
+Humidity: 37.49%  Temperature: 35.57°C
+RPC setFan
+[sensors] soilRaw=1877 lightRaw=2906
+RPC setFan
+Published: {"temperature":35.57453156,"humidity":37.48979568,"soil":76.61224365,"light":75.04851532,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+RPC setFan
+[sensors] soilRaw=1759 lightRaw=2928
+Humidity: 37.37%  Temperature: 35.61°C
+[sensors] soilRaw=1262 lightRaw=2925
+Published: {"temperature":35.60848236,"humidity":37.36610413,"soil":0,"light":75.65843964,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2963
+RPC setPump
+[sensors] soilRaw=1469 lightRaw=2946
+Humidity: 37.45%  Temperature: 35.56°C
+[sensors] soilRaw=1827 lightRaw=2949
+Published: {"temperature":35.56060791,"humidity":37.44668961,"soil":74.57142639,"light":76.24064636,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1842 lightRaw=2961
+Humidity: 37.61%  Temperature: 35.39°C
+[sensors] soilRaw=1129 lightRaw=2959
+Published: {"temperature":35.3931427,"humidity":37.61358261,"soil":0,"light":76.5178833,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2898
+RPC setPump
+RPC setFan
+[sensors] soilRaw=0 lightRaw=2910
+Humidity: 37.75%  Temperature: 35.28°C
+RPC setFan
+[sensors] soilRaw=1421 lightRaw=2914
+Published: {"temperature":35.28251648,"humidity":37.74795532,"soil":58,"light":75.27030945,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=1305 lightRaw=2908
+Humidity: 37.81%  Temperature: 35.37°C
+[sensors] soilRaw=1312 lightRaw=2685
+Published: {"temperature":35.37158966,"humidity":37.8115654,"soil":53.10203934,"light":75.85250854,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1322 lightRaw=2933
+[sensors] soilRaw=1304 lightRaw=2941
+Humidity: 37.60%  Temperature: 35.56°C
+[sensors] soilRaw=1326 lightRaw=2943
+Published: {"temperature":35.55736542,"humidity":37.60290146,"soil":54.12244797,"light":76.07430267,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1289 lightRaw=2905
+Humidity: 37.37%  Temperature: 35.83°C
+[sensors] soilRaw=1358 lightRaw=2906
+Published: {"temperature":35.82553864,"humidity":37.37239838,"soil":53.67346954,"light":75.13169098,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1336 lightRaw=2908
+[sensors] soilRaw=1397 lightRaw=2909
+Humidity: 37.28%  Temperature: 36.15°C
+RPC setPump
+[sensors] soilRaw=1088 lightRaw=2920
+Published: {"temperature":36.14940643,"humidity":37.27874756,"soil":44.40816498,"light":75.43665314,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2921
+Humidity: 37.01%  Temperature: 36.30°C
+[sensors] soilRaw=0 lightRaw=2918
+Published: {"temperature":36.30409241,"humidity":37.00675964,"soil":0,"light":75.29803467,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2916
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2898
+Humidity: 36.71%  Temperature: 36.43°C
+[sensors] soilRaw=1164 lightRaw=2909
+Published: {"temperature":36.42559052,"humidity":36.70625687,"soil":47.51020432,"light":75.13169098,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1278 lightRaw=2891
+Humidity: 36.80%  Temperature: 36.54°C
+[sensors] soilRaw=1349 lightRaw=2909
+Published: {"temperature":36.53926849,"humidity":36.79885864,"soil":51.1428566,"light":75.13169098,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1358 lightRaw=2903
+[sensors] soilRaw=1333 lightRaw=2904
+Humidity: 36.80%  Temperature: 36.61°C
+[sensors] soilRaw=1377 lightRaw=2898
+Published: {"temperature":36.61384583,"humidity":36.80009842,"soil":56.20408249,"light":74.82672882,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1323 lightRaw=2901
+Humidity: 36.73%  Temperature: 36.74°C
+[sensors] soilRaw=1377 lightRaw=2907
+Published: {"temperature":36.74354553,"humidity":36.73429489,"soil":54.24489975,"light":74.99307251,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1318 lightRaw=2901
+[sensors] soilRaw=1340 lightRaw=2904
+Humidity: 36.58%  Temperature: 36.72°C
+[sensors] soilRaw=1408 lightRaw=2905
+Published: {"temperature":36.72237396,"humidity":36.58304214,"soil":57.46938705,"light":75.0207901,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1361 lightRaw=2936
+Humidity: 36.54%  Temperature: 36.72°C
+[sensors] soilRaw=1367 lightRaw=2937
+Published: {"temperature":36.72370911,"humidity":36.54031754,"soil":55.55102158,"light":75.9356842,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1348 lightRaw=2934
+[sensors] soilRaw=1338 lightRaw=2906
+Humidity: 36.60%  Temperature: 36.86°C
+[sensors] soilRaw=1353 lightRaw=2906
+Published: {"temperature":36.86466217,"humidity":36.59954071,"soil":55.22449112,"light":75.04851532,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1372 lightRaw=2915
+Humidity: 36.60%  Temperature: 36.90°C
+[sensors] soilRaw=1296 lightRaw=2919
+Published: {"temperature":36.90395355,"humidity":36.60449982,"soil":56.89796066,"light":75.27030945,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1275 lightRaw=2937
+[sensors] soilRaw=1356 lightRaw=2932
+Humidity: 36.56%  Temperature: 36.84°C
+[sensors] soilRaw=1357 lightRaw=2936
+Published: {"temperature":36.83948517,"humidity":36.5562439,"soil":55.38775635,"light":75.88023376,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1359 lightRaw=2935
+[sensors] soilRaw=1350 lightRaw=2930
+Humidity: 36.42%  Temperature: 36.63°C
+Published: {"temperature":36.62796021,"humidity":36.42368317,"soil":57.42856979,"light":75.71389008,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1355 lightRaw=2938
+[sensors] soilRaw=1360 lightRaw=2934
+Humidity: 36.79%  Temperature: 36.36°C
+[sensors] soilRaw=1329 lightRaw=2926
+Published: {"temperature":36.35578156,"humidity":36.78646088,"soil":54.24489975,"light":75.60299683,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1455 lightRaw=2933
+[sensors] soilRaw=1371 lightRaw=2935
+Humidity: 37.06%  Temperature: 36.05°C
+Published: {"temperature":36.0452652,"humidity":37.05806732,"soil":54.20408249,"light":75.79705811,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1372 lightRaw=2930
+[sensors] soilRaw=1355 lightRaw=2934
+Humidity: 37.36%  Temperature: 35.80°C
+[sensors] soilRaw=1341 lightRaw=2933
+Published: {"temperature":35.80207825,"humidity":37.35713959,"soil":54.73469543,"light":75.79705811,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1321 lightRaw=2935
+[sensors] soilRaw=1308 lightRaw=2927
+Humidity: 37.53%  Temperature: 35.82°C
+Published: {"temperature":35.81848145,"humidity":37.52861023,"soil":56.20408249,"light":75.71389008,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1325 lightRaw=2931
+[sensors] soilRaw=1380 lightRaw=2928
+RPC setPump
+Humidity: 37.50%  Temperature: 35.90°C
+RPC setPump
+[sensors] soilRaw=1331 lightRaw=2957
+Published: {"temperature":35.9003067,"humidity":37.49828339,"soil":54.32653046,"light":76.46243286,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=274 lightRaw=2950
+[sensors] soilRaw=0 lightRaw=2944
+Humidity: 37.42%  Temperature: 36.02°C
+Published: {"temperature":36.01856232,"humidity":37.42046356,"soil":0,"light":76.07430267,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2941
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2939
+Humidity: 37.33%  Temperature: 36.10°C
+[sensors] soilRaw=1394 lightRaw=2864
+Published: {"temperature":36.09600067,"humidity":37.3292923,"soil":56.89796066,"light":73.88411713,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1471 lightRaw=2902
+[sensors] soilRaw=1457 lightRaw=2897
+Humidity: 37.30%  Temperature: 36.08°C
+Published: {"temperature":36.07635498,"humidity":37.29839325,"soil":58.04081726,"light":74.77127838,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1360 lightRaw=2906
+[sensors] soilRaw=1419 lightRaw=2878
+Humidity: 37.19%  Temperature: 35.95°C
+[sensors] soilRaw=1388 lightRaw=2867
+Published: {"temperature":35.95066071,"humidity":37.18957901,"soil":56.65306091,"light":73.96728516,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1382 lightRaw=2841
+[sensors] soilRaw=1367 lightRaw=2828
+Humidity: 37.45%  Temperature: 35.97°C
+Published: {"temperature":35.96611023,"humidity":37.45479584,"soil":57.51020432,"light":74.93762207,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1309 lightRaw=2899
+[sensors] soilRaw=1353 lightRaw=2901
+Humidity: 37.60%  Temperature: 35.95°C
+[sensors] soilRaw=1294 lightRaw=2900
+Published: {"temperature":35.95256805,"humidity":37.6036644,"soil":52.81632614,"light":74.88217163,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1311 lightRaw=2937
+[sensors] soilRaw=1361 lightRaw=2941
+Humidity: 37.60%  Temperature: 35.92°C
+Published: {"temperature":35.91690063,"humidity":37.60051727,"soil":54.93877411,"light":76.1574707,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1409 lightRaw=2934
+[sensors] soilRaw=1327 lightRaw=2930
+Humidity: 37.39%  Temperature: 35.78°C
+[sensors] soilRaw=1319 lightRaw=2927
+Published: {"temperature":35.77651978,"humidity":37.38555908,"soil":53.83673477,"light":75.63071442,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1316 lightRaw=2887
+[sensors] soilRaw=1363 lightRaw=2913
+Humidity: 37.51%  Temperature: 35.58°C
+Published: {"temperature":35.57682037,"humidity":37.51115799,"soil":54.53061295,"light":75.7416153,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1341 lightRaw=2910
+[sensors] soilRaw=1356 lightRaw=540
+Humidity: 37.77%  Temperature: 35.40°C
+[sensors] soilRaw=1347 lightRaw=460
+Published: {"temperature":35.39886475,"humidity":37.76817322,"soil":54.97959137,"light":7.235929966,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1306 lightRaw=235
+[sensors] soilRaw=1356 lightRaw=277
+Humidity: 37.88%  Temperature: 35.38°C
+Published: {"temperature":35.38341522,"humidity":37.87755966,"soil":56.97959137,"light":75.35347748,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1346 lightRaw=2935
+[sensors] soilRaw=1245 lightRaw=2935
+Humidity: 37.80%  Temperature: 35.54°C
+[sensors] soilRaw=1390 lightRaw=2903
+Published: {"temperature":35.54172516,"humidity":37.79859543,"soil":56.73469543,"light":74.96534729,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1350 lightRaw=2885
+[sensors] soilRaw=1299 lightRaw=2925
+Humidity: 37.49%  Temperature: 35.74°C
+Published: {"temperature":35.73989868,"humidity":37.49322891,"soil":51.55102158,"light":75.40892792,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1324 lightRaw=2915
+[sensors] soilRaw=1359 lightRaw=2917
+Humidity: 38.46%  Temperature: 34.60°C
+[sensors] soilRaw=1357 lightRaw=2924
+Published: {"temperature":34.59739685,"humidity":38.46120834,"soil":55.38775635,"light":75.54754639,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1303 lightRaw=2922
+[sensors] soilRaw=1317 lightRaw=2924
+Humidity: 40.04%  Temperature: 33.21°C
+Published: {"temperature":33.20617676,"humidity":40.04249573,"soil":54.81632614,"light":75.43665314,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1314 lightRaw=2929
+[sensors] soilRaw=1331 lightRaw=2928
+Humidity: 41.43%  Temperature: 31.76°C
+[sensors] soilRaw=1329 lightRaw=2922
+Published: {"temperature":31.75544739,"humidity":41.42723083,"soil":54.24489975,"light":75.49209595,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1287 lightRaw=2917
+RPC setFan
+[sensors] soilRaw=1312 lightRaw=2917
+RPC setFan
+Humidity: 42.97%  Temperature: 30.56°C
+Published: {"temperature":30.55515289,"humidity":42.96951294,"soil":55.59183502,"light":75.63071442,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1342 lightRaw=2923
+[sensors] soilRaw=1383 lightRaw=2921
+[sensors] soilRaw=1386 lightRaw=2919
+Humidity: 43.20%  Temperature: 30.27°C
+Published: {"temperature":30.26504517,"humidity":43.19963455,"soil":56.57143021,"light":75.40892792,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=1382 lightRaw=2919
+[sensors] soilRaw=1324 lightRaw=2919
+Humidity: 44.27%  Temperature: 29.82°C
+Published: {"temperature":29.82406616,"humidity":44.26879883,"soil":55.10203934,"light":75.35347748,"pump":true,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=1356 lightRaw=2919
+RPC setFan
+RPC setFan
+[sensors] soilRaw=1346 lightRaw=2924
+[sensors] soilRaw=1380 lightRaw=2931
+Humidity: 45.02%  Temperature: 29.43°C
+Published: {"temperature":29.43382263,"humidity":45.02372742,"soil":56.32653046,"light":75.7416153,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1377 lightRaw=2925
+[sensors] soilRaw=1375 lightRaw=2939
+Humidity: 44.91%  Temperature: 29.27°C
+Published: {"temperature":29.27417755,"humidity":44.91138458,"soil":54.57143021,"light":76.07430267,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1391 lightRaw=2940
+[sensors] soilRaw=1377 lightRaw=2938
+[sensors] soilRaw=1366 lightRaw=2937
+Humidity: 45.05%  Temperature: 29.14°C
+Published: {"temperature":29.14085388,"humidity":45.05281448,"soil":55.75510025,"light":75.90795898,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1330 lightRaw=2930
+[sensors] soilRaw=1385 lightRaw=2930
+Humidity: 45.25%  Temperature: 29.09°C
+Published: {"temperature":29.09049988,"humidity":45.24593353,"soil":56.69387817,"light":75.82478333,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1358 lightRaw=2934
+[sensors] soilRaw=1334 lightRaw=2935
+[sensors] soilRaw=1334 lightRaw=2933
+Humidity: 45.35%  Temperature: 29.06°C
+Published: {"temperature":29.06398773,"humidity":45.34769058,"soil":54.44897842,"light":75.79705811,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1416 lightRaw=2932
+[sensors] soilRaw=1334 lightRaw=2932
+Humidity: 45.26%  Temperature: 29.03°C
+Published: {"temperature":29.03213501,"humidity":45.26128769,"soil":54.61224365,"light":75.71389008,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1401 lightRaw=2942
+[sensors] soilRaw=1399 lightRaw=2927
+[sensors] soilRaw=1368 lightRaw=2953
+Humidity: 45.37%  Temperature: 29.05°C
+Published: {"temperature":29.04853821,"humidity":45.36838531,"soil":55.83673477,"light":76.35153961,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1283 lightRaw=2935
+[sensors] soilRaw=1303 lightRaw=2934
+Humidity: 45.46%  Temperature: 29.05°C
+Published: {"temperature":29.04949188,"humidity":45.46232224,"soil":55.79591751,"light":75.90795898,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1307 lightRaw=2935
+[sensors] soilRaw=1308 lightRaw=2939
+[sensors] soilRaw=1352 lightRaw=2943
+Humidity: 45.54%  Temperature: 29.03°C
+Published: {"temperature":29.02698517,"humidity":45.5368042,"soil":55.18367386,"light":76.07430267,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1312 lightRaw=2936
+[sensors] soilRaw=1302 lightRaw=2942
+Humidity: 45.67%  Temperature: 29.06°C
+Published: {"temperature":29.05597687,"humidity":45.66793442,"soil":55.06122589,"light":75.82478333,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1317 lightRaw=2947
+[sensors] soilRaw=1340 lightRaw=2934
+[sensors] soilRaw=1322 lightRaw=2928
+Humidity: 45.74%  Temperature: 29.06°C
+Published: {"temperature":29.05769348,"humidity":45.73707581,"soil":53.95918274,"light":75.65843964,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1330 lightRaw=2935
+[sensors] soilRaw=1397 lightRaw=2939
+Humidity: 45.68%  Temperature: 29.04°C
+Published: {"temperature":29.04453278,"humidity":45.67604065,"soil":56.61224365,"light":75.96340179,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1391 lightRaw=2935
+[sensors] soilRaw=1372 lightRaw=2935
+[sensors] soilRaw=1372 lightRaw=2942
+Humidity: 45.67%  Temperature: 29.04°C
+Published: {"temperature":29.03766632,"humidity":45.66822052,"soil":56,"light":76.04657745,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1301 lightRaw=2940
+[sensors] soilRaw=1380 lightRaw=2938
+Humidity: 45.70%  Temperature: 29.04°C
+Published: {"temperature":29.03518677,"humidity":45.70140839,"soil":55.87755203,"light":75.99112701,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1352 lightRaw=2939
+[sensors] soilRaw=1290 lightRaw=2939
+[sensors] soilRaw=1363 lightRaw=2940
+Humidity: 45.74%  Temperature: 29.02°C
+Published: {"temperature":29.01935577,"humidity":45.74460983,"soil":55.63265228,"light":75.99112701,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1333 lightRaw=2930
+[sensors] soilRaw=1335 lightRaw=2934
+Humidity: 45.72%  Temperature: 29.03°C
+Published: {"temperature":29.02851105,"humidity":45.72496414,"soil":55.7142868,"light":75.82478333,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1309 lightRaw=2936
+[sensors] soilRaw=1368 lightRaw=2933
+[sensors] soilRaw=1298 lightRaw=2923
+Humidity: 45.80%  Temperature: 29.01°C
+Published: {"temperature":29.00562286,"humidity":45.80373764,"soil":52.97959137,"light":75.51982117,"pump":true,"fan":true,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=1387 lightRaw=2932
+[sensors] soilRaw=1362 lightRaw=2931
+Humidity: 45.96%  Temperature: 29.00°C
+Published: {"temperature":29.00333405,"humidity":45.95813751,"soil":54,"light":75.76934052,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1369 lightRaw=2933
+[sensors] soilRaw=1288 lightRaw=2928
+[sensors] soilRaw=1343 lightRaw=2935
+Published: {"temperature":29.00333405,"humidity":45.95813751,"soil":54.81632614,"light":75.85250854,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.90%  Temperature: 29.00°C
+[sensors] soilRaw=944 lightRaw=2951
+[sensors] soilRaw=0 lightRaw=2945
+Published: {"temperature":29.00104523,"humidity":45.89672089,"soil":0,"light":76.32381439,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.18%  Temperature: 29.01°C
+[sensors] soilRaw=0 lightRaw=2940
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2930
+[sensors] soilRaw=1308 lightRaw=2935
+Published: {"temperature":29.00981903,"humidity":46.17795944,"soil":53.38775635,"light":75.85250854,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.80%  Temperature: 28.96°C
+[sensors] soilRaw=1353 lightRaw=2937
+[sensors] soilRaw=1322 lightRaw=2933
+Published: {"temperature":28.95774841,"humidity":45.80097198,"soil":53.7142868,"light":75.63071442,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.93%  Temperature: 28.91°C
+[sensors] soilRaw=1331 lightRaw=2931
+[sensors] soilRaw=1349 lightRaw=1879
+[sensors] soilRaw=1322 lightRaw=771
+Published: {"temperature":28.90701294,"humidity":45.9312439,"soil":53.95918274,"light":15.85805416,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.13%  Temperature: 28.86°C
+[sensors] soilRaw=1338 lightRaw=224
+[sensors] soilRaw=1360 lightRaw=334
+Published: {"temperature":28.85704041,"humidity":46.12512589,"soil":54.77550888,"light":70.16911316,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1318 lightRaw=2945
+Humidity: 46.39%  Temperature: 28.82°C
+[sensors] soilRaw=1301 lightRaw=2945
+[sensors] soilRaw=1307 lightRaw=2940
+Published: {"temperature":28.82003784,"humidity":46.39263153,"soil":53.34693909,"light":75.99112701,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.19%  Temperature: 28.77°C
+[sensors] soilRaw=1321 lightRaw=2954
+[sensors] soilRaw=1258 lightRaw=2972
+Published: {"temperature":28.76796722,"humidity":46.18682861,"soil":38.16326523,"light":76.7396698,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=260 lightRaw=2966
+Humidity: 46.06%  Temperature: 28.77°C
+[sensors] soilRaw=0 lightRaw=2969
+[sensors] soilRaw=0 lightRaw=2957
+Published: {"temperature":28.76529694,"humidity":46.0568428,"soil":0,"light":76.46243286,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.10%  Temperature: 28.74°C
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2950
+[sensors] soilRaw=0 lightRaw=2946
+Published: {"temperature":28.73897552,"humidity":46.09966278,"soil":0,"light":76.40699005,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1306 lightRaw=2946
+Humidity: 46.21%  Temperature: 28.71°C
+[sensors] soilRaw=1339 lightRaw=2950
+[sensors] soilRaw=1354 lightRaw=2942
+Published: {"temperature":28.71208191,"humidity":46.2097168,"soil":55.26530457,"light":76.04657745,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.20%  Temperature: 28.68°C
+[sensors] soilRaw=1304 lightRaw=2940
+[sensors] soilRaw=1303 lightRaw=2948
+Published: {"temperature":28.68289948,"humidity":46.19836807,"soil":55.51020432,"light":75.99112701,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1306 lightRaw=2945
+Humidity: 46.06%  Temperature: 28.67°C
+[sensors] soilRaw=1360 lightRaw=2943
+[sensors] soilRaw=1360 lightRaw=2953
+Published: {"temperature":28.66535187,"humidity":46.06370926,"soil":55.51020432,"light":76.35153961,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.18%  Temperature: 28.64°C
+[sensors] soilRaw=1343 lightRaw=2952
+[sensors] soilRaw=1369 lightRaw=2952
+Published: {"temperature":28.63903046,"humidity":46.18167877,"soil":53.34693909,"light":76.32381439,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1361 lightRaw=2953
+Humidity: 46.29%  Temperature: 28.60°C
+[sensors] soilRaw=1367 lightRaw=2948
+[sensors] soilRaw=1324 lightRaw=2942
+Published: {"temperature":28.59611511,"humidity":46.29163742,"soil":54.04081726,"light":76.04657745,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.46%  Temperature: 28.58°C
+[sensors] soilRaw=1375 lightRaw=2918
+[sensors] soilRaw=0 lightRaw=2825
+Published: {"temperature":28.57723236,"humidity":46.45738602,"soil":0,"light":72.63654327,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2805
+Humidity: 46.93%  Temperature: 28.54°C
+[sensors] soilRaw=0 lightRaw=2654
+[sensors] soilRaw=2029 lightRaw=2332
+Published: {"temperature":28.54347229,"humidity":46.93031311,"soil":82.81632996,"light":59.13501358,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+Humidity: 48.25%  Temperature: 28.53°C
+[sensors] soilRaw=2141 lightRaw=1841
+[sensors] soilRaw=2194 lightRaw=2560
+Published: {"temperature":28.53069305,"humidity":48.25258255,"soil":89.87754822,"light":66.2046051,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2210 lightRaw=2152
+Humidity: 49.33%  Temperature: 28.49°C
+[sensors] soilRaw=2221 lightRaw=2232
+[sensors] soilRaw=2226 lightRaw=2877
+Published: {"temperature":28.49273682,"humidity":49.32518005,"soil":90.85713959,"light":74.24452209,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.48%  Temperature: 28.48°C
+[sensors] soilRaw=2242 lightRaw=2919
+[sensors] soilRaw=2252 lightRaw=2913
+Published: {"temperature":28.47671509,"humidity":47.48096466,"soil":91.5102005,"light":75.32575226,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2247 lightRaw=2903
+Humidity: 47.22%  Temperature: 28.45°C
+[sensors] soilRaw=2092 lightRaw=2853
+[sensors] soilRaw=133 lightRaw=2869
+Published: {"temperature":28.45153809,"humidity":47.21784592,"soil":5.428571224,"light":74.0227356,"pump":false,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+Humidity: 46.91%  Temperature: 28.47°C
+[sensors] soilRaw=9 lightRaw=2869
+[sensors] soilRaw=14 lightRaw=2854
+Published: {"temperature":28.46813202,"humidity":46.9086647,"soil":80.20407867,"light":73.35736084,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1991 lightRaw=2849
+RPC setPump
+Humidity: 46.89%  Temperature: 28.45°C
+[sensors] soilRaw=2042 lightRaw=2854
+[sensors] soilRaw=1827 lightRaw=2869
+Published: {"temperature":28.44581604,"humidity":46.89121246,"soil":74.57142639,"light":74.0227356,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.98%  Temperature: 28.45°C
+[sensors] soilRaw=2103 lightRaw=2869
+[sensors] soilRaw=2075 lightRaw=2868
+Published: {"temperature":28.44581604,"humidity":46.98410034,"soil":86.16326904,"light":73.85639191,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2136 lightRaw=2854
+Humidity: 47.19%  Temperature: 28.41°C
+[sensors] soilRaw=2142 lightRaw=2878
+[sensors] soilRaw=2121 lightRaw=2868
+Published: {"temperature":28.41014862,"humidity":47.19467163,"soil":86.57142639,"light":73.99501038,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 46.94%  Temperature: 28.42°C
+[sensors] soilRaw=2116 lightRaw=2874
+[sensors] soilRaw=2132 lightRaw=2878
+Published: {"temperature":28.42330933,"humidity":46.93880081,"soil":86.61224365,"light":74.10590363,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2131 lightRaw=2866
+Humidity: 46.67%  Temperature: 28.41°C
+[sensors] soilRaw=2140 lightRaw=2806
+[sensors] soilRaw=2193 lightRaw=2800
+Published: {"temperature":28.41453552,"humidity":46.66671753,"soil":89.5102005,"light":72.10978699,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.15%  Temperature: 28.38°C
+[sensors] soilRaw=2083 lightRaw=2788
+[sensors] soilRaw=2098 lightRaw=2803
+Published: {"temperature":28.38039398,"humidity":47.15356827,"soil":86.40816498,"light":72.22068024,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2134 lightRaw=2838
+Humidity: 47.82%  Temperature: 28.35°C
+[sensors] soilRaw=2116 lightRaw=2826
+[sensors] soilRaw=2112 lightRaw=2812
+Published: {"temperature":28.35197449,"humidity":47.8222847,"soil":86.20407867,"light":72.44247437,"pump":false,"fan":false,"fw_version":"1.0.0"}
+Humidity: 47.39%  Temperature: 28.34°C
+[sensors] soilRaw=2133 lightRaw=2810
+[sensors] soilRaw=2142 lightRaw=2815
+Published: {"temperature":28.3416748,"humidity":47.38531113,"soil":89.67346954,"light":72.91378021,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1892 lightRaw=2822
+Humidity: 47.64%  Temperature: 28.29°C
+[sensors] soilRaw=1728 lightRaw=2798
+[sensors] soilRaw=2118 lightRaw=2845
+Published: {"temperature":28.29265594,"humidity":47.63936996,"soil":86.44898224,"light":73.35736084,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2076 lightRaw=2692
+Humidity: 50.61%  Temperature: 28.28°C
+[sensors] soilRaw=2131 lightRaw=2671
+Published: {"temperature":28.28483582,"humidity":50.6114006,"soil":89.63265228,"light":68.94926453,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2175 lightRaw=2783
+Humidity: 50.54%  Temperature: 28.28°C
+[sensors] soilRaw=2168 lightRaw=2790
+[sensors] soilRaw=2150 lightRaw=2933
+Published: {"temperature":28.27854156,"humidity":50.53758621,"soil":87.75510406,"light":75.79705811,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2165 lightRaw=2770
+Humidity: 49.30%  Temperature: 28.27°C
+[sensors] soilRaw=2156 lightRaw=2909
+Published: {"temperature":28.26805115,"humidity":49.29790497,"soil":88.36734772,"light":75.65843964,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2172 lightRaw=2925
+Humidity: 47.73%  Temperature: 28.26°C
+[sensors] soilRaw=2155 lightRaw=2928
+[sensors] soilRaw=2173 lightRaw=2931
+Published: {"temperature":28.26023102,"humidity":47.73321152,"soil":88.69387817,"light":75.7416153,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2176 lightRaw=2931
+Humidity: 47.34%  Temperature: 28.27°C
+[sensors] soilRaw=2170 lightRaw=2931
+Published: {"temperature":28.26747894,"humidity":47.3400116,"soil":87.87754822,"light":75.57527161,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=2154 lightRaw=2934
+Humidity: 47.31%  Temperature: 28.29°C
+[sensors] soilRaw=2149 lightRaw=2929
+[sensors] soilRaw=2154 lightRaw=2924
+Published: {"temperature":28.28578949,"humidity":47.30510712,"soil":87.91836548,"light":75.54754639,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2157 lightRaw=2926
+Humidity: 47.23%  Temperature: 28.28°C
+[sensors] soilRaw=2142 lightRaw=2929
+Published: {"temperature":28.2781601,"humidity":47.22547531,"soil":87.79592133,"light":75.85250854,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2154 lightRaw=2927
+Humidity: 47.12%  Temperature: 28.30°C
+[sensors] soilRaw=2097 lightRaw=2919
+[sensors] soilRaw=1960 lightRaw=2924
+Published: {"temperature":28.29818726,"humidity":47.12095261,"soil":80,"light":75.54754639,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1832 lightRaw=2936
+Humidity: 46.90%  Temperature: 28.29°C
+[sensors] soilRaw=1903 lightRaw=2931
+Published: {"temperature":28.28960419,"humidity":46.90446854,"soil":78.53060913,"light":75.63071442,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1916 lightRaw=2932
+Humidity: 46.95%  Temperature: 28.33°C
+[sensors] soilRaw=2012 lightRaw=2922
+[sensors] soilRaw=2050 lightRaw=2932
+Published: {"temperature":28.32832336,"humidity":46.95072174,"soil":83.67346954,"light":75.76934052,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2060 lightRaw=2930
+Humidity: 46.98%  Temperature: 28.31°C
+[sensors] soilRaw=2108 lightRaw=2920
+Published: {"temperature":28.31325531,"humidity":46.98467255,"soil":85.7142868,"light":75.54754639,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2090 lightRaw=2934
+Humidity: 47.05%  Temperature: 28.30°C
+[sensors] soilRaw=2125 lightRaw=2927
+[sensors] soilRaw=2133 lightRaw=2934
+Published: {"temperature":28.30410004,"humidity":47.04856873,"soil":87.06122589,"light":75.82478333,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2138 lightRaw=2931
+Humidity: 46.84%  Temperature: 28.30°C
+[sensors] soilRaw=2142 lightRaw=2929
+Published: {"temperature":28.29627991,"humidity":46.84305191,"soil":88,"light":75.79705811,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2150 lightRaw=2929
+Humidity: 46.83%  Temperature: 28.31°C
+[sensors] soilRaw=2145 lightRaw=2931
+[sensors] soilRaw=2152 lightRaw=2931
+Published: {"temperature":28.30543518,"humidity":46.83208466,"soil":87.83673096,"light":75.7416153,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2144 lightRaw=2925
+Humidity: 47.01%  Temperature: 28.28°C
+[sensors] soilRaw=2150 lightRaw=2938
+Published: {"temperature":28.28273773,"humidity":47.00813293,"soil":87.87754822,"light":75.46437836,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2160 lightRaw=2929
+Humidity: 47.16%  Temperature: 28.28°C
+[sensors] soilRaw=2155 lightRaw=2928
+[sensors] soilRaw=2155 lightRaw=2929
+Published: {"temperature":28.27892303,"humidity":47.16444016,"soil":87.95918274,"light":75.68616486,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2143 lightRaw=2919
+Humidity: 47.06%  Temperature: 28.26°C
+[sensors] soilRaw=2029 lightRaw=2920
+Published: {"temperature":28.25717926,"humidity":47.05820084,"soil":76.40816498,"light":75.7416153,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=1566 lightRaw=2929
+Humidity: 46.86%  Temperature: 28.25°C
+[sensors] soilRaw=1826 lightRaw=2924
+[sensors] soilRaw=1918 lightRaw=2926
+Published: {"temperature":28.25107574,"humidity":46.85821533,"soil":78.2857132,"light":75.60299683,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2020 lightRaw=2926
+Humidity: 46.90%  Temperature: 28.26°C
+[sensors] soilRaw=2074 lightRaw=2755
+Published: {"temperature":28.26385498,"humidity":46.89626694,"soil":85.75510406,"light":74.35542297,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2126 lightRaw=2891
+Humidity: 47.12%  Temperature: 28.24°C
+[sensors] soilRaw=2135 lightRaw=2888
+[sensors] soilRaw=2168 lightRaw=2887
+Published: {"temperature":28.24478149,"humidity":47.12266922,"soil":88.4897995,"light":74.52176666,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=2174 lightRaw=2898
+Humidity: 46.98%  Temperature: 28.24°C
+[sensors] soilRaw=2170 lightRaw=2893
+Published: {"temperature":28.23791504,"humidity":46.98152542,"soil":89.30612183,"light":74.77127838,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2189 lightRaw=2890
+Humidity: 46.90%  Temperature: 28.26°C
+[sensors] soilRaw=2186 lightRaw=2889
+[sensors] soilRaw=2199 lightRaw=2893
+Published: {"temperature":28.25717926,"humidity":46.8993187,"soil":89.75510406,"light":74.68810272,"pump":false,"fan":true,"fw_version":"1.0.0"}
+RPC setFan
+[sensors] soilRaw=2200 lightRaw=2896
+Humidity: 46.82%  Temperature: 28.27°C
+[sensors] soilRaw=2220 lightRaw=2876
+Published: {"temperature":28.26538086,"humidity":46.824646,"soil":90.4897995,"light":75.04851532,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2198 lightRaw=2915
+[sensors] soilRaw=2205 lightRaw=2926
+Humidity: 46.91%  Temperature: 28.26°C
+[sensors] soilRaw=2209 lightRaw=2914
+Published: {"temperature":28.26213837,"humidity":46.90542221,"soil":90.16326904,"light":75.27030945,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2218 lightRaw=2918
+Humidity: 46.93%  Temperature: 28.25°C
+[sensors] soilRaw=2199 lightRaw=2898
+Published: {"temperature":28.25431824,"humidity":46.93021774,"soil":90.08163452,"light":72.94150543,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2202 lightRaw=2813
+[sensors] soilRaw=2203 lightRaw=2857
+Humidity: 47.72%  Temperature: 28.29°C
+[sensors] soilRaw=2210 lightRaw=2870
+Published: {"temperature":28.29036713,"humidity":47.71642685,"soil":90.20407867,"light":74.05046082,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2208 lightRaw=2873
+Humidity: 47.80%  Temperature: 28.33°C
+[sensors] soilRaw=2213 lightRaw=2866
+Published: {"temperature":28.32660675,"humidity":47.80330658,"soil":89.30612183,"light":75.32575226,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2207 lightRaw=2918
+[sensors] soilRaw=2197 lightRaw=2917
+Humidity: 47.12%  Temperature: 28.58°C
+[sensors] soilRaw=2202 lightRaw=2918
+Published: {"temperature":28.58467102,"humidity":47.11942673,"soil":89.87754822,"light":75.3812027,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2203 lightRaw=2916
+Humidity: 46.09%  Temperature: 29.21°C
+[sensors] soilRaw=2181 lightRaw=2921
+Published: {"temperature":29.20856476,"humidity":46.09060287,"soil":89.87754822,"light":75.40892792,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2210 lightRaw=2913
+[sensors] soilRaw=2208 lightRaw=2921
+Humidity: 45.85%  Temperature: 29.52°C
+[sensors] soilRaw=2205 lightRaw=2913
+Published: {"temperature":29.51622009,"humidity":45.85227966,"soil":90,"light":75.24258423,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2194 lightRaw=2825
+Humidity: 44.98%  Temperature: 29.80°C
+[sensors] soilRaw=2208 lightRaw=2818
+Published: {"temperature":29.7952652,"humidity":44.9848175,"soil":90.24489594,"light":71.61075592,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2202 lightRaw=2783
+[sensors] soilRaw=2204 lightRaw=2761
+Humidity: 44.76%  Temperature: 29.95°C
+[sensors] soilRaw=2202 lightRaw=2743
+Published: {"temperature":29.94880676,"humidity":44.76232529,"soil":89.87754822,"light":70.52952576,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2201 lightRaw=2836
+Humidity: 45.03%  Temperature: 30.06°C
+[sensors] soilRaw=2204 lightRaw=2829
+Published: {"temperature":30.05771637,"humidity":45.03259659,"soil":89.46939087,"light":72.94150543,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2202 lightRaw=2842
+[sensors] soilRaw=2200 lightRaw=2708
+Humidity: 46.16%  Temperature: 30.14°C
+[sensors] soilRaw=2200 lightRaw=2713
+Published: {"temperature":30.13954163,"humidity":46.16231918,"soil":89.79592133,"light":69.69780731,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2206 lightRaw=2692
+Humidity: 44.62%  Temperature: 30.24°C
+[sensors] soilRaw=2206 lightRaw=2703
+Published: {"temperature":30.24082184,"humidity":44.6185112,"soil":89.42857361,"light":69.67008972,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2203 lightRaw=2691
+[sensors] soilRaw=2212 lightRaw=2668
+Humidity: 44.02%  Temperature: 30.57°C
+[sensors] soilRaw=2205 lightRaw=2666
+Published: {"temperature":30.5721283,"humidity":44.01731491,"soil":90,"light":68.39479065,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2209 lightRaw=2666
+Humidity: 43.75%  Temperature: 30.90°C
+[sensors] soilRaw=2210 lightRaw=2647
+Published: {"temperature":30.8965683,"humidity":43.74961853,"soil":90.57142639,"light":67.42445374,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2212 lightRaw=2642
+[sensors] soilRaw=2199 lightRaw=2654
+Humidity: 43.29%  Temperature: 31.41°C
+[sensors] soilRaw=2208 lightRaw=2679
+Published: {"temperature":31.40983582,"humidity":43.29433441,"soil":90.12245178,"light":68.75519562,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2209 lightRaw=2699
+Humidity: 42.63%  Temperature: 32.00°C
+[sensors] soilRaw=2216 lightRaw=2696
+Published: {"temperature":32.00397491,"humidity":42.62924194,"soil":90.2857132,"light":68.67202759,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2200 lightRaw=2672
+[sensors] soilRaw=2210 lightRaw=2676
+Humidity: 41.82%  Temperature: 32.60°C
+[sensors] soilRaw=2207 lightRaw=2660
+Published: {"temperature":32.60231018,"humidity":41.81566238,"soil":90.08163452,"light":68.22844696,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2221 lightRaw=2683
+Humidity: 41.14%  Temperature: 33.21°C
+[sensors] soilRaw=2204 lightRaw=2677
+Published: {"temperature":33.20922852,"humidity":41.13607407,"soil":90.08163452,"light":68.42250824,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2200 lightRaw=2668
+[sensors] soilRaw=2213 lightRaw=2663
+Humidity: 40.44%  Temperature: 33.78°C
+[sensors] soilRaw=2203 lightRaw=2646
+Published: {"temperature":33.77552032,"humidity":40.43664932,"soil":89.91836548,"light":67.84030914,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2210 lightRaw=2644
+Humidity: 39.78%  Temperature: 34.31°C
+[sensors] soilRaw=2205 lightRaw=2633
+Published: {"temperature":34.31472778,"humidity":39.78300095,"soil":90.44898224,"light":67.28583527,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2212 lightRaw=2631
+[sensors] soilRaw=2212 lightRaw=2622
+Humidity: 39.12%  Temperature: 34.75°C
+[sensors] soilRaw=2214 lightRaw=2635
+Published: {"temperature":34.74617004,"humidity":39.12391663,"soil":90.36734772,"light":67.53534698,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2213 lightRaw=2713
+Humidity: 38.56%  Temperature: 35.15°C
+[sensors] soilRaw=2214 lightRaw=2667
+Published: {"temperature":35.14823914,"humidity":38.56315613,"soil":90.7755127,"light":68.64430237,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2216 lightRaw=2677
+[sensors] soilRaw=2229 lightRaw=2661
+Humidity: 38.34%  Temperature: 35.55°C
+[sensors] soilRaw=2219 lightRaw=2663
+Published: {"temperature":35.54916382,"humidity":38.33971024,"soil":90.57142639,"light":68.31161499,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2209 lightRaw=2669
+Humidity: 37.95%  Temperature: 35.92°C
+[sensors] soilRaw=2225 lightRaw=2668
+Published: {"temperature":35.92262268,"humidity":37.95490265,"soil":90.4897995,"light":68.45023346,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2218 lightRaw=2670
+[sensors] soilRaw=2222 lightRaw=2666
+Humidity: 37.60%  Temperature: 36.30°C
+[sensors] soilRaw=2219 lightRaw=2677
+Published: {"temperature":36.30409241,"humidity":37.59975433,"soil":90.57142639,"light":68.69975281,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2216 lightRaw=2663
+[sensors] soilRaw=2214 lightRaw=2660
+Humidity: 37.05%  Temperature: 36.71°C
+Published: {"temperature":36.71016693,"humidity":37.04633713,"soil":90.89795685,"light":68.08982849,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2218 lightRaw=2651
+[sensors] soilRaw=2212 lightRaw=2654
+Humidity: 36.52%  Temperature: 37.14°C
+[sensors] soilRaw=2216 lightRaw=2645
+Published: {"temperature":37.1421814,"humidity":36.51943207,"soil":90.44898224,"light":67.81258392,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2219 lightRaw=2649
+[sensors] soilRaw=2209 lightRaw=2610
+Humidity: 36.14%  Temperature: 37.59°C
+Published: {"temperature":37.58525848,"humidity":36.13834381,"soil":90.53060913,"light":67.0085907,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2208 lightRaw=2591
+[sensors] soilRaw=2215 lightRaw=2569
+Humidity: 35.81%  Temperature: 38.02°C
+[sensors] soilRaw=2220 lightRaw=2586
+Published: {"temperature":38.01841736,"humidity":35.80789566,"soil":90.61224365,"light":66.17687988,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2218 lightRaw=2583
+[sensors] soilRaw=2209 lightRaw=2559
+Humidity: 35.11%  Temperature: 38.42°C
+Published: {"temperature":38.42220306,"humidity":35.10732651,"soil":90.24489594,"light":65.59468079,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2213 lightRaw=2565
+[sensors] soilRaw=2206 lightRaw=2582
+Humidity: 34.74%  Temperature: 38.84°C
+[sensors] soilRaw=2204 lightRaw=2538
+Published: {"temperature":38.8420105,"humidity":34.73987579,"soil":89.95918274,"light":64.84613037,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2212 lightRaw=2538
+[sensors] soilRaw=2214 lightRaw=2532
+Humidity: 34.40%  Temperature: 39.22°C
+Published: {"temperature":39.22100067,"humidity":34.39769745,"soil":90.04081726,"light":64.09758759,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2208 lightRaw=2508
+[sensors] soilRaw=2221 lightRaw=2499
+Humidity: 34.19%  Temperature: 39.57°C
+[sensors] soilRaw=2216 lightRaw=2478
+Published: {"temperature":39.57004547,"humidity":34.18626785,"soil":90.44898224,"light":63.18270111,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2214 lightRaw=2486
+[sensors] soilRaw=2207 lightRaw=2488
+Humidity: 33.85%  Temperature: 39.87°C
+Published: {"temperature":39.8733139,"humidity":33.84656906,"soil":90.36734772,"light":63.57083511,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2204 lightRaw=2481
+[sensors] soilRaw=2204 lightRaw=2482
+Humidity: 33.55%  Temperature: 40.17°C
+[sensors] soilRaw=2216 lightRaw=2350
+Published: {"temperature":40.16838074,"humidity":33.54692459,"soil":90.44898224,"light":59.63404465,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2210 lightRaw=2127
+[sensors] soilRaw=2206 lightRaw=2828
+Humidity: 33.40%  Temperature: 40.44°C
+Published: {"temperature":40.44437408,"humidity":33.40005875,"soil":90.36734772,"light":62.65594864,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2220 lightRaw=2492
+[sensors] soilRaw=2237 lightRaw=2362
+Humidity: 33.11%  Temperature: 40.17°C
+[sensors] soilRaw=2253 lightRaw=2793
+Published: {"temperature":40.17028809,"humidity":33.11424255,"soil":91.95918274,"light":71.91571808,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2247 lightRaw=2787
+[sensors] soilRaw=2234 lightRaw=2776
+Humidity: 37.57%  Temperature: 35.23°C
+Published: {"temperature":35.23178101,"humidity":37.57448196,"soil":91.67346954,"light":71.19490051,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2242 lightRaw=2770
+[sensors] soilRaw=2238 lightRaw=2767
+Humidity: 39.39%  Temperature: 33.42°C
+[sensors] soilRaw=2247 lightRaw=2764
+Published: {"temperature":33.41846466,"humidity":39.38808441,"soil":91.7142868,"light":71.11172485,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2241 lightRaw=2765
+[sensors] soilRaw=2230 lightRaw=2764
+Humidity: 40.90%  Temperature: 31.94°C
+Published: {"temperature":31.93721771,"humidity":40.89784622,"soil":91.95918274,"light":70.72359467,"pump":false,"fan":true,"fw_version":"1.0.0"}
+[sensors] soilRaw=2237 lightRaw=2761
+[sensors] soilRaw=2241 lightRaw=2760
+Humidity: 42.68%  Temperature: 30.77°C
+[sensors] soilRaw=2238 lightRaw=2753
+Published: {"temperature":30.77354431,"humidity":42.68417358,"soil":91.34693909,"light":70.8067627,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2241 lightRaw=2742
+[sensors] soilRaw=2240 lightRaw=2732
+Humidity: 43.20%  Temperature: 30.35°C
+Published: {"temperature":30.35106659,"humidity":43.19868088,"soil":91.30612183,"light":70.39090729,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2235 lightRaw=2744
+[sensors] soilRaw=2243 lightRaw=2727
+Humidity: 43.40%  Temperature: 30.30°C
+[sensors] soilRaw=2238 lightRaw=2734
+Published: {"temperature":30.30261993,"humidity":43.39523315,"soil":91.34693909,"light":70.28001404,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=2230 lightRaw=2727
+[sensors] soilRaw=2256 lightRaw=2736
+Humidity: 43.32%  Temperature: 30.25°C
+Published: {"temperature":30.24787903,"humidity":43.31884384,"soil":90.4897995,"light":70.39090729,"pump":true,"fan":false,"fw_version":"1.0.0"}
+RPC setPump
+[sensors] soilRaw=2209 lightRaw=2741
+[sensors] soilRaw=2206 lightRaw=2752
+Humidity: 43.21%  Temperature: 30.24°C
+[sensors] soilRaw=2216 lightRaw=2355
+Published: {"temperature":30.23777008,"humidity":43.20793152,"soil":90.44898224,"light":59.77266312,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2485
+[sensors] soilRaw=0 lightRaw=2356
+Humidity: 43.29%  Temperature: 30.21°C
+Published: {"temperature":30.21316528,"humidity":43.28784943,"soil":0,"light":57.58247757,"pump":false,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=68 lightRaw=2261
+RPC setPump
+[sensors] soilRaw=0 lightRaw=2372
+Humidity: 45.22%  Temperature: 30.21°C
+[sensors] soilRaw=0 lightRaw=2248
+Published: {"temperature":30.21411896,"humidity":45.22352219,"soil":0,"light":56.80620956,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=944 lightRaw=2260
+[sensors] soilRaw=0 lightRaw=2309
+Humidity: 44.04%  Temperature: 30.19°C
+Published: {"temperature":30.1897049,"humidity":44.03781891,"soil":0.081632651,"light":58.80233002,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2783
+[sensors] soilRaw=0 lightRaw=2803
+Humidity: 43.51%  Temperature: 30.15°C
+[sensors] soilRaw=0 lightRaw=2738
+Published: {"temperature":30.15365601,"humidity":43.51472855,"soil":0,"light":70.39090729,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2711
+[sensors] soilRaw=0 lightRaw=2496
+Humidity: 44.22%  Temperature: 30.13°C
+Published: {"temperature":30.13305664,"humidity":44.2199707,"soil":0,"light":72.83060455,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2832
+[sensors] soilRaw=0 lightRaw=2834
+[sensors] soilRaw=0 lightRaw=2833
+Humidity: 44.41%  Temperature: 30.09°C
+Published: {"temperature":30.08804321,"humidity":44.40984726,"soil":0,"light":73.02467346,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=1 lightRaw=2827
+[sensors] soilRaw=0 lightRaw=2250
+Humidity: 43.95%  Temperature: 30.06°C
+Published: {"temperature":30.06324768,"humidity":43.95494461,"soil":0,"light":50.65151215,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=3 lightRaw=1509
+[sensors] soilRaw=0 lightRaw=277
+[sensors] soilRaw=0 lightRaw=286
+Humidity: 44.40%  Temperature: 30.04°C
+Published: {"temperature":30.03997803,"humidity":44.40279007,"soil":0,"light":2.411976814,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=210
+[sensors] soilRaw=0 lightRaw=2770
+Humidity: 44.39%  Temperature: 30.03°C
+Published: {"temperature":30.03349304,"humidity":44.38648224,"soil":0,"light":72.05433655,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2803
+[sensors] soilRaw=0 lightRaw=2775
+[sensors] soilRaw=0 lightRaw=2863
+Humidity: 44.15%  Temperature: 30.00°C
+Published: {"temperature":30.00030518,"humidity":44.14873123,"soil":0,"light":73.85639191,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2884
+[sensors] soilRaw=0 lightRaw=2879
+Humidity: 44.02%  Temperature: 29.96°C
+Published: {"temperature":29.95796204,"humidity":44.01531219,"soil":0,"light":74.46631622,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2876
+[sensors] soilRaw=1 lightRaw=2880
+[sensors] soilRaw=0 lightRaw=2881
+Humidity: 44.06%  Temperature: 29.94°C
+Published: {"temperature":29.93545532,"humidity":44.05603409,"soil":0,"light":74.35542297,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2876
+[sensors] soilRaw=0 lightRaw=2877
+Humidity: 44.06%  Temperature: 29.92°C
+Published: {"temperature":29.91600037,"humidity":44.05975342,"soil":0,"light":74.41086578,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2887
+[sensors] soilRaw=0 lightRaw=2881
+[sensors] soilRaw=0 lightRaw=2883
+Humidity: 43.95%  Temperature: 29.87°C
+Published: {"temperature":29.87289429,"humidity":43.95484924,"soil":0,"light":74.41086578,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2883
+[sensors] soilRaw=0 lightRaw=2889
+Humidity: 44.09%  Temperature: 29.85°C
+Published: {"temperature":29.85477448,"humidity":44.08664703,"soil":0,"light":74.27224731,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2879
+[sensors] soilRaw=0 lightRaw=2883
+[sensors] soilRaw=0 lightRaw=2893
+Humidity: 44.23%  Temperature: 29.81°C
+Published: {"temperature":29.80804443,"humidity":44.23065186,"soil":0,"light":74.68810272,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2886
+[sensors] soilRaw=0 lightRaw=2890
+Humidity: 44.32%  Temperature: 29.75°C
+Published: {"temperature":29.74815369,"humidity":44.32382584,"soil":0,"light":74.63265991,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=3 lightRaw=2888
+[sensors] soilRaw=0 lightRaw=2883
+[sensors] soilRaw=0 lightRaw=2890
+Humidity: 44.31%  Temperature: 29.71°C
+Published: {"temperature":29.70905304,"humidity":44.30532455,"soil":0,"light":74.60493469,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2891
+[sensors] soilRaw=0 lightRaw=2882
+Published: {"temperature":29.70905304,"humidity":44.30532455,"soil":0,"light":74.54948425,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.41%  Temperature: 29.69°C
+[sensors] soilRaw=0 lightRaw=2887
+[sensors] soilRaw=0 lightRaw=2884
+[sensors] soilRaw=0 lightRaw=2879
+Published: {"temperature":29.69169617,"humidity":44.40813065,"soil":0,"light":74.29997253,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.46%  Temperature: 29.67°C
+[sensors] soilRaw=0 lightRaw=2884
+[sensors] soilRaw=0 lightRaw=2872
+Published: {"temperature":29.66747284,"humidity":44.45714951,"soil":0,"light":73.88411713,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.47%  Temperature: 29.62°C
+[sensors] soilRaw=0 lightRaw=2856
+[sensors] soilRaw=0 lightRaw=2830
+[sensors] soilRaw=0 lightRaw=2817
+Published: {"temperature":29.61940765,"humidity":44.4691658,"soil":0,"light":72.58109283,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.37%  Temperature: 29.59°C
+[sensors] soilRaw=0 lightRaw=2804
+[sensors] soilRaw=0 lightRaw=2800
+Published: {"temperature":29.59327698,"humidity":44.3728447,"soil":0,"light":71.77709961,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.43%  Temperature: 29.53°C
+[sensors] soilRaw=0 lightRaw=2783
+[sensors] soilRaw=0 lightRaw=2791
+[sensors] soilRaw=0 lightRaw=2783
+Published: {"temperature":29.52518463,"humidity":44.42615509,"soil":0,"light":71.63848114,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.54%  Temperature: 29.50°C
+[sensors] soilRaw=0 lightRaw=2790
+[sensors] soilRaw=0 lightRaw=2788
+Published: {"temperature":29.50057983,"humidity":44.53907013,"soil":0,"light":71.69393158,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.65%  Temperature: 29.46°C
+[sensors] soilRaw=0 lightRaw=2789
+[sensors] soilRaw=0 lightRaw=2784
+[sensors] soilRaw=9 lightRaw=2789
+Published: {"temperature":29.46491241,"humidity":44.64817047,"soil":0.367346942,"light":71.80482483,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.68%  Temperature: 29.43°C
+[sensors] soilRaw=0 lightRaw=2788
+[sensors] soilRaw=0 lightRaw=2783
+Published: {"temperature":29.43115234,"humidity":44.67849731,"soil":0,"light":71.49986267,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.69%  Temperature: 29.38°C
+[sensors] soilRaw=0 lightRaw=2782
+[sensors] soilRaw=0 lightRaw=2777
+[sensors] soilRaw=0 lightRaw=2782
+Published: {"temperature":29.38194275,"humidity":44.68631744,"soil":0,"light":71.61075592,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.79%  Temperature: 29.32°C
+[sensors] soilRaw=0 lightRaw=2783
+[sensors] soilRaw=0 lightRaw=2783
+Published: {"temperature":29.32415009,"humidity":44.79122162,"soil":0,"light":71.63848114,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.82%  Temperature: 29.33°C
+[sensors] soilRaw=0 lightRaw=2784
+[sensors] soilRaw=0 lightRaw=2782
+[sensors] soilRaw=2 lightRaw=2780
+Published: {"temperature":29.32720184,"humidity":44.8179245,"soil":0.081632651,"light":71.55530548,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.88%  Temperature: 29.27°C
+[sensors] soilRaw=0 lightRaw=2784
+[sensors] soilRaw=0 lightRaw=2788
+Published: {"temperature":29.27322388,"humidity":44.88039017,"soil":0,"light":71.72164917,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2784
+Humidity: 44.87%  Temperature: 29.27°C
+[sensors] soilRaw=0 lightRaw=2791
+[sensors] soilRaw=0 lightRaw=2788
+Published: {"temperature":29.26502228,"humidity":44.87018585,"soil":0,"light":71.77709961,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 44.90%  Temperature: 29.19°C
+[sensors] soilRaw=0 lightRaw=2787
+[sensors] soilRaw=0 lightRaw=2797
+Published: {"temperature":29.18663025,"humidity":44.89679337,"soil":0,"light":72.24840546,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2799
+Humidity: 45.15%  Temperature: 29.16°C
+[sensors] soilRaw=0 lightRaw=2802
+[sensors] soilRaw=0 lightRaw=2802
+Published: {"temperature":29.1601181,"humidity":45.14884949,"soil":0,"light":72.16523743,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.28%  Temperature: 29.13°C
+[sensors] soilRaw=0 lightRaw=2814
+[sensors] soilRaw=0 lightRaw=2823
+Published: {"temperature":29.1261673,"humidity":45.27692795,"soil":0,"light":72.80288696,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2826
+Humidity: 45.22%  Temperature: 29.09°C
+[sensors] soilRaw=0 lightRaw=2825
+[sensors] soilRaw=0 lightRaw=2821
+Published: {"temperature":29.09202576,"humidity":45.21598816,"soil":0,"light":72.69198608,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.27%  Temperature: 29.08°C
+[sensors] soilRaw=0 lightRaw=2826
+[sensors] soilRaw=0 lightRaw=2840
+Published: {"temperature":29.07543182,"humidity":45.26500702,"soil":0,"light":73.44052887,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2859
+Humidity: 45.35%  Temperature: 29.02°C
+[sensors] soilRaw=0 lightRaw=2862
+[sensors] soilRaw=0 lightRaw=2861
+Published: {"temperature":29.01573181,"humidity":45.34835815,"soil":0,"light":73.80094147,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.40%  Temperature: 29.00°C
+[sensors] soilRaw=0 lightRaw=2849
+[sensors] soilRaw=0 lightRaw=2845
+Published: {"temperature":28.99742126,"humidity":45.40452957,"soil":0,"light":73.3019104,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2839
+Humidity: 45.38%  Temperature: 28.98°C
+[sensors] soilRaw=0 lightRaw=2838
+[sensors] soilRaw=0 lightRaw=2844
+Published: {"temperature":28.98197174,"humidity":45.37715912,"soil":0,"light":73.32963562,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.38%  Temperature: 28.93°C
+[sensors] soilRaw=0 lightRaw=2852
+[sensors] soilRaw=0 lightRaw=2855
+Published: {"temperature":28.9276123,"humidity":45.38097382,"soil":0,"light":73.85639191,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2850
+Humidity: 45.55%  Temperature: 28.91°C
+[sensors] soilRaw=0 lightRaw=2856
+[sensors] soilRaw=0 lightRaw=2855
+Published: {"temperature":28.91464233,"humidity":45.54729462,"soil":0,"light":73.63459778,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.63%  Temperature: 28.88°C
+[sensors] soilRaw=0 lightRaw=2856
+[sensors] soilRaw=0 lightRaw=2862
+Published: {"temperature":28.87821198,"humidity":45.63055038,"soil":0,"light":73.74549866,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2858
+Humidity: 45.74%  Temperature: 28.85°C
+[sensors] soilRaw=0 lightRaw=2853
+[sensors] soilRaw=0 lightRaw=2850
+Published: {"temperature":28.85494232,"humidity":45.7367897,"soil":0,"light":73.49597931,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.68%  Temperature: 28.82°C
+[sensors] soilRaw=0 lightRaw=2845
+[sensors] soilRaw=0 lightRaw=2842
+Published: {"temperature":28.8187027,"humidity":45.68319321,"soil":0,"light":73.02467346,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2846
+Humidity: 45.68%  Temperature: 28.79°C
+[sensors] soilRaw=3 lightRaw=2831
+[sensors] soilRaw=0 lightRaw=2810
+Published: {"temperature":28.78665924,"humidity":45.67651749,"soil":0,"light":72.38702393,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.79%  Temperature: 28.77°C
+[sensors] soilRaw=0 lightRaw=2765
+[sensors] soilRaw=0 lightRaw=2766
+Published: {"temperature":28.77349854,"humidity":45.78533173,"soil":0,"light":71.05628204,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2764
+Humidity: 45.94%  Temperature: 28.74°C
+[sensors] soilRaw=0 lightRaw=2728
+[sensors] soilRaw=0 lightRaw=2743
+Published: {"temperature":28.74317169,"humidity":45.94392776,"soil":0,"light":70.52952576,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.82%  Temperature: 28.72°C
+[sensors] soilRaw=0 lightRaw=2749
+[sensors] soilRaw=1 lightRaw=2760
+Published: {"temperature":28.72447968,"humidity":45.8199501,"soil":0,"light":70.86221313,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2745
