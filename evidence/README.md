@@ -20,5 +20,6 @@ Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay 
 | File | Mã | Nội dung |
 |---|---|---|
 | `T11_T13_board_serial_log_2026-12-05.txt` | T11, T12, T13 | Log Serial của node1 (YoloUNO) chạy thật, 394 bản tin telemetry: nhiệt độ 27,9 → 40,4 °C khi hơ DHT20; 64 lệnh `RPC setPump`, 21 lệnh `RPC setFan` nhận từ CoreIOT (gồm cả luật RuleChain và nút bấm, log không phân biệt nguồn); 1 lần kết nối lại MQTT. Log không ghi alarm, bằng chứng alarm là clip/ảnh trên CoreIOT |
+| `T14_elegantota_serial_1.0.0_to_1.0.1.txt` | T14 | Board thật 05/12: đang chạy 1.0.0, tải `smart-garden_1.0.1.bin` ở `/update` (ElegantOTA), board khởi động lại (`RTC_SW_CPU_RST`), in `Smart Garden firmware v1.0.1`, telemetry `fw_version` 1.0.1 |
 
 Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.

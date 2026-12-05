@@ -1,0 +1,66 @@
+Humidity: 45.13%  Temperature: 27.29°C
+[sensors] soilRaw=0 lightRaw=2709
+[sensors] soilRaw=0 lightRaw=2708
+Published: {"temperature":27.28862762,"humidity":45.12720108,"soil":0,"light":69.2819519,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2699
+Humidity: 45.19%  Temperature: 27.32°C
+[sensors] soilRaw=0 lightRaw=2703
+[sensors] soilRaw=0 lightRaw=2706
+Published: {"temperature":27.32143402,"humidity":45.19224167,"soil":0,"light":69.50374603,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.19%  Temperature: 27.31°C
+[sensors] soilRaw=0 lightRaw=2714
+[sensors] soilRaw=0 lightRaw=2702
+Published: {"temperature":27.31456757,"humidity":45.18861771,"soil":0,"light":68.53340912,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2696
+Humidity: 44.84%  Temperature: 27.33°C
+[sensors] soilRaw=0 lightRaw=2701
+[sensors] soilRaw=0 lightRaw=2710
+Published: {"temperature":27.32696533,"humidity":44.83976364,"soil":0,"light":69.61463928,"pump":true,"fan":false,"fw_version":"1.0.0"}
+Humidity: 45.00%  Temperature: 27.35°C
+[sensors] soilRaw=0 lightRaw=2700
+[sensors] soilRaw=0 lightRaw=2704
+Published: {"temperature":27.3525238,"humidity":45.00207901,"soil":0,"light":69.47602081,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2693
+Humidity: 45.06%  Temperature: 27.34°C
+[sensors] soilRaw=0 lightRaw=2706
+[sensors] soilRaw=0 lightRaw=2699
+Published: {"temperature":27.34336853,"humidity":45.05729675,"soil":0,"light":69.30967712,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2701
+Humidity: 45.12%  Temperature: 27.37°C
+[sensors] soilRaw=0 lightRaw=2700
+Published: {"temperature":27.36568451,"humidity":45.11604309,"soil":0,"light":69.61463928,"pump":true,"fan":false,"fw_version":"1.0.0"}
+[sensors] soilRaw=0 lightRaw=2700
+Humidity: 44.94%  Temperature: 27.40°C
+[sensors] soilRaw=0 lightRaw=2698
+[sensors] soilRaw=0 lightRaw=2705
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x9 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037ac86
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+Smart Garden firmware v1.0.1
+Humidity: 0.00%  Temperature: 0.00°C
+[sensors] soilRaw=0 lightRaw=2690
+WiFi connected, IP 10.185.36.155, channel 11
+WiFi channel: 11 (set the same channel in node2 config)
+ESP-NOW receiver ready, MAC: A4:CB:8F:F1:10:9C
+Connected to CoreIOT
+[sensors] soilRaw=0 lightRaw=2699
+Published: {"temperature":0,"humidity":0,"soil":0,"light":69.50374603,"pump":true,"fan":false,"fw_version":"1.0.1"}
+[sensors] soilRaw=0 lightRaw=2707
+Humidity: 44.80%  Temperature: 27.43°C
+[sensors] soilRaw=0 lightRaw=2708
+[sensors] soilRaw=0 lightRaw=2705
+Published: {"temperature":27.42977142,"humidity":44.79560852,"soil":0,"light":69.47602081,"pump":true,"fan":false,"fw_version":"1.0.1"}
+Humidity: 44.84%  Temperature: 27.44°C
+[sensors] soilRaw=0 lightRaw=2699
+Connected to CoreIOT
+[sensors] soilRaw=0 lightRaw=2716
+Published: {"temperature":27.43606567,"humidity":44.83633041,"soil":0,"light":69.67008972,"pump":true,"fan":false,"fw_version":"1.0.1"}
+[sensors] soilRaw=0 lightRaw=2705
+Humidity: 44.88%  Temperature: 27.4
