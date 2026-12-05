@@ -25,5 +25,8 @@ Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay 
 | `T14_coreiot_ota_serial_screenshot.png` | T14 | Ảnh monitor cuối lần OTA từ CoreIOT: `DOWNLOADED`, `VERIFIED`, `UPDATING`, khởi động lại, `v1.0.2` |
 | `T14_coreiot_profile_firmware_assigned.png` | T14 | Hồ sơ thiết bị `garden`: Firmware được gán `smart-garden (1.0.2)` |
 | `T14_coreiot_telemetry_updated.png` | T14 | `GARDEN_NODE1` telemetry: `current_fw_version` 1.0.2, `fw_state` UPDATED (05/12 11:20:26) |
+| `T08_gateway_terminal_connected.png` | T08 | Terminal gateway 05/12: `Connected to CoreIOT as gateway`, `POST /ingest` 200 lúc 11:28:17 |
+| `T10_gateway_ui_virtual_device.png` | T10 | Giao diện `127.0.0.1:5000` hiện `GARDEN_VIRTUAL1` và lệnh gửi dữ liệu (nhập tay) |
+| `T15_coreiot_child_device_telemetry.png` | T15 | CoreIOT: thiết bị con `GARDEN_VIRTUAL1` tự xuất hiện, telemetry nhận lúc 11:28:17 |
 
 Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.
