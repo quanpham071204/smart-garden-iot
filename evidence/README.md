@@ -29,5 +29,6 @@ Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay 
 | `T10_gateway_ui_virtual_device.png` | T10 | Giao diện `127.0.0.1:5000` hiện `GARDEN_VIRTUAL1` và lệnh gửi dữ liệu (nhập tay) |
 | `T15_coreiot_child_device_telemetry.png` | T15 | CoreIOT: thiết bị con `GARDEN_VIRTUAL1` tự xuất hiện, telemetry nhận lúc 11:28:17 |
 | `T09_N06_events_log_anomaly_2026-12-05.csv` | T09, N06 | Các dòng ngày 05/12 của `gateway/logs/events.csv`: dòng `anomaly,soil,5,z=-56.34` lúc 11:30:50 (dữ liệu nhập tay) và các lệnh điều khiển |
+| `N06_gateway_ui_anomaly_yes.png` | T09, N06 | Giao diện gateway: `GARDEN_VIRTUAL1` soil 5, cột Anomaly = YES (dữ liệu nhập tay) |
 
 Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.
