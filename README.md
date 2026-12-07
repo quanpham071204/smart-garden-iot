@@ -1,7 +1,22 @@
+# Smart Garden: IoT course project (CO3037, HCMUT)
+
+Individual project of Phạm Anh Quân (2353011), class CO3037_CC02, semester 261.
+A smart garden on the YoloUNO (ESP32-S3) and CoreIOT: sensing, pump and fan control by a RuleChain,
+alarm, on-device web page, OTA from CoreIOT, ESP-NOW from a Yolo:Bit and a Python gateway with anomaly detection.
+
+- Report (PDF): [`docs/CO3037_CC02_2353011_IoTReport.pdf`](docs/CO3037_CC02_2353011_IoTReport.pdf)
+- Demo clips (05/12/2026): https://drive.google.com/drive/folders/1dk3UXK3werqamVZm_ww3bNIRB3E7LIsJ
+- Evidence (logs, screenshots): [`evidence/`](evidence/)
+- Code from the instructor's sample `nhanksd85/YoloUNO_PlatformIO` is marked in the table at the end of this file.
+- Secrets (`node1/include/secrets.h`, `gateway/.env`) are not in the repository: copy the `*.example` files.
+
+The rest of this README is in Vietnamese.
+
+---
+
 # Smart Garden (đồ án IoT, 1 người)
 
 Vườn thông minh trên YoloUNO ESP32-S3 (node1) + Yolo:Bit (node2) + CoreIOT.
-Kế hoạch và mã điểm T/N: `../CHUAN-BI-T5-26-11.md`.
 
 ## Kiến trúc
 
