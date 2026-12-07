@@ -37,7 +37,6 @@ Task FreeRTOS trên node1: `temp_humi_monitor` (DHT20), `sensors_task` (đất, 
 | `node2/` | Firmware Yolo:Bit, gửi ESP-NOW (board `esp32dev`, cần xác nhận) |
 | `gateway/` | Gateway Python: MQTT Gateway API, web Flask, phát hiện bất thường |
 | `tools/sim_device.py` | Thiết bị giả (mở rộng `Lab/Lab1/lab1_device.py`) |
-| `BAO-CAO-CODEX.md` | Báo cáo kiểm tra |
 
 ## Bảng mã T/N -> file
 
