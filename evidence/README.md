@@ -30,5 +30,8 @@ Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay 
 | `T15_coreiot_child_device_telemetry.png` | T15 | CoreIOT: thiết bị con `GARDEN_VIRTUAL1` tự xuất hiện, telemetry nhận lúc 11:28:17 |
 | `T09_N06_events_log_anomaly_2026-12-05.csv` | T09, N06 | Các dòng ngày 05/12 của `gateway/logs/events.csv`: dòng `anomaly,soil,5,z=-56.34` lúc 11:30:50 (dữ liệu nhập tay) và các lệnh điều khiển |
 | `N06_gateway_ui_anomaly_yes.png` | T09, N06 | Giao diện gateway: `GARDEN_VIRTUAL1` soil 5, cột Anomaly = YES (dữ liệu nhập tay) |
+| `T07_board_web_phone.png` | T07 | Trang web của board trên điện thoại, cắt từ clip C4 (10:30) |
+| `T11_coreiot_dashboard_real_board.jpg` | T11 | Dashboard CoreIOT với số liệu thật của board, cắt từ clip C1 (10:21) |
+| `T13_alarm_real_board.jpg` | T13 | Alarm "High Temperature" của `GARDEN_NODE1` lúc 10:44:07, cắt từ clip C3 |
 
 Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.
