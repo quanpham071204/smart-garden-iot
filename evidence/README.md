@@ -33,5 +33,6 @@ Khi có board thật, quay lại các cảnh này theo `../DEMO-T5.md` và thay 
 | `T07_board_web_phone.png` | T07 | Trang web của board trên điện thoại, cắt từ clip C4 (10:30) |
 | `T11_coreiot_dashboard_real_board.jpg` | T11 | Dashboard CoreIOT với số liệu thật của board, cắt từ clip C1 (10:21) |
 | `T13_alarm_real_board.jpg` | T13 | Alarm "High Temperature" của `GARDEN_NODE1` lúc 10:44:07, cắt từ clip C3 |
+| `node1_wiring_photo.jpg` | – | Ảnh nối dây Node 1 (YoloUNO, DHT20, LCD, quạt đang quay), cắt từ clip C1 |
 
-Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). File clip nằm ở máy/Drive của người làm, không nằm trong repo.
+Clip đã quay ở lab: C1 (T11 dashboard), C2 (T12), C3 (T13), C4 (T07 web trên board). Clip nằm trên Drive (thư mục chia sẻ chỉ xem): https://drive.google.com/drive/folders/1dk3UXK3werqamVZm_ww3bNIRB3E7LIsJ
