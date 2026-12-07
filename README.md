@@ -5,6 +5,7 @@ A smart garden on the YoloUNO (ESP32-S3) and CoreIOT: sensing, pump and fan cont
 alarm, on-device web page, OTA from CoreIOT, ESP-NOW from a Yolo:Bit and a Python gateway with anomaly detection.
 
 - Report (PDF): [`docs/CO3037_CC02_2353011_IoTReport.pdf`](docs/CO3037_CC02_2353011_IoTReport.pdf)
+- Demo video (7 min): https://drive.google.com/file/d/1Shpp7ZYR2h4hVqluoMVQnn9CAsqf6zgf/view
 - Demo clips (05/12/2026): https://drive.google.com/drive/folders/1dk3UXK3werqamVZm_ww3bNIRB3E7LIsJ
 - Evidence (logs, screenshots): [`evidence/`](evidence/)
 - Code from the instructor's sample `nhanksd85/YoloUNO_PlatformIO` is marked in the table at the end of this file.
